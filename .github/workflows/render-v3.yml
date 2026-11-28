@@ -33,6 +33,13 @@ jobs:
           python -m pip install --upgrade pip
           pip install numpy==1.26.4 opencv-python-headless==4.10.0.84 pillow==10.4.0 scipy==1.13.1
 
+      - name: Install ffmpeg + ffprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          ffmpeg -version | head -2
+          ffprobe -version | head -1
+
       - name: Download render inputs (artwork, panels, audio, FX bakes, fonts)
         run: |
           curl -L --fail --retry 3 -o render_inputs_v3.zip \
