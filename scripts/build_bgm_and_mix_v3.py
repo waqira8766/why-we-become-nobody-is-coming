@@ -3,8 +3,10 @@ equal-power crossfades, low-passed to sit under the narration, 100Hz-rate sidech
 Tone.js SFX stems mixed at 0.6, two-pass EBU R128 lock to -16 LUFS. Zero synthesized music."""
 import json
 import math
+import os
 import re
 import subprocess
+import tempfile
 from pathlib import Path
 import numpy as np
 from scipy.io import wavfile
@@ -22,12 +24,17 @@ XFADE_S = 2.0
 
 
 def decode_mono_f32(path, sr=SR):
-    out = Path("/tmp/opencode/dec_tmp.wav")
-    subprocess.run(
-        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-ar", str(sr), "-ac", "1", "-c:a", "pcm_s16le", str(out)],
-        check=True,
-    )
-    sr2, data = wavfile.read(str(out))
+    fd, tmp = tempfile.mkstemp(suffix=".wav", prefix="wwb_dec_")
+    os.close(fd)
+    out = Path(tmp)
+    try:
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-ar", str(sr), "-ac", "1", "-c:a", "pcm_s16le", str(out)],
+            check=True,
+        )
+        sr2, data = wavfile.read(str(out))
+    finally:
+        out.unlink(missing_ok=True)
     assert sr2 == sr
     if data.ndim > 1:
         data = data.mean(axis=1)
