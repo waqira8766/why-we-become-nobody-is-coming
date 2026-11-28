@@ -10,7 +10,7 @@ import numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, filtfilt
 
-BASE = Path("/kaggle/working/nobody-is-coming")
+BASE = Path(__file__).resolve().parents[1]
 AUDIO_DIR = BASE / "audio"
 FX_OUT = BASE / "work/fx_out_v2"
 MIX_DIR = BASE / "work/audio_mix_v3"

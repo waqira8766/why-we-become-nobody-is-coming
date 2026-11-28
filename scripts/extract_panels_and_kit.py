@@ -5,7 +5,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-BASE = Path("/kaggle/working/nobody-is-coming")
+BASE = Path(__file__).resolve().parents[1]
 INPUTS = BASE / "inputs"
 WORK = BASE / "work"
 LAYERS = WORK / "layers"

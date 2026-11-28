@@ -28,7 +28,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 cv2.setNumThreads(2)
 
-BASE = Path("/kaggle/working/nobody-is-coming")
+BASE = Path(__file__).resolve().parents[1]
 WORK = BASE / "work"
 FONTS = BASE / "assets/fonts"
 BRAND = BASE / "assets/brand"
