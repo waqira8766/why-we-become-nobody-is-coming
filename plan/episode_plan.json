@@ -1,0 +1,273 @@
+{
+  "title": "The Day You Realize Nobody Is Coming to Save You",
+  "channel": "Why We Become",
+  "audio": {
+    "raw_wav": "/kaggle/working/nobody-is-coming/audio/voiceover_raw.wav",
+    "processed_wav": "/kaggle/working/nobody-is-coming/audio/voiceover_processed.wav",
+    "processed_duration_s": 612.649,
+    "lufs": -16.05,
+    "true_peak_db": -0.97,
+    "stt_model": "deepgram-nova-3",
+    "word_count": 1855
+  },
+  "render_target": "local-kaggle-resumable",
+  "budget": {
+    "landscape_sheets": 13,
+    "landscape_panels": 117,
+    "landscape_thumbnails": 3,
+    "short_sheets": {
+      "S1": 3,
+      "S2": 4,
+      "S3": 3,
+      "total": 10
+    },
+    "short_covers": 6,
+    "kit_sheets_missing": 2
+  },
+  "reused_assets": {
+    "v1_character_poses": [
+      "wwb-v1-character-poses-004-overwhelmed-crouch",
+      "wwb-v1-character-poses-005-reach-up",
+      "wwb-v1-character-poses-006-seated-lean-back",
+      "wwb-v1-character-poses-007-exhausted-bend",
+      "wwb-v1-character-poses-010-shrug",
+      "wwb-v1-character-poses-011-confused",
+      "wwb-v1-character-poses-012-walk-right",
+      "wwb-v1-character-poses-013-run-right",
+      "wwb-v1-character-poses-015-seated-knees-up",
+      "wwb-v1-character-poses-016-meditate",
+      "wwb-v1-character-poses-018-sad-slump",
+      "wwb-v1-character-poses-019-hands-on-hips",
+      "wwb-v1-character-poses-020-arms-crossed",
+      "wwb-v1-character-poses-021-facepalm",
+      "wwb-v1-character-poses-024-cold-self-hug",
+      "wwb-v1-character-poses-025-throw-object",
+      "wwb-v1-character-poses-028-dejected-stand",
+      "wwb-v1-character-poses-032-look-up",
+      "wwb-v1-character-poses-033-sit-on-edge",
+      "wwb-v1-character-poses-034-arms-out"
+    ],
+    "v1_props_architecture_emotions": [
+      "wwb-v1-architecture-pathways-003-doorway-square",
+      "wwb-v1-architecture-pathways-013-doorway-door-open",
+      "wwb-v1-architecture-pathways-014-doorway-wide-open",
+      "wwb-v1-architecture-pathways-015-doorway-door-closed",
+      "wwb-v1-architecture-pathways-036-bridge-arched",
+      "wwb-v1-architecture-pathways-039-door-swing",
+      "wwb-v1-architecture-pathways-041-stairs-wide-rust",
+      "wwb-v1-environment-boundaries-001-door-closed",
+      "wwb-v1-environment-boundaries-002-door-ajar",
+      "wwb-v1-environment-boundaries-011-chair-wood",
+      "wwb-v1-environment-boundaries-012-chair-office",
+      "wwb-v1-environment-boundaries-014-bench-long",
+      "wwb-v1-environment-boundaries-016-phone-a",
+      "wwb-v1-environment-boundaries-027-notebook-closed",
+      "wwb-v1-environment-boundaries-039-barricade",
+      "wwb-v1-emotions-connections-001-speech-empty",
+      "wwb-v1-emotions-connections-002-thought-empty",
+      "wwb-v1-emotions-connections-003-speech-shout",
+      "wwb-v1-emotions-connections-024-hands-disconnect",
+      "wwb-v1-emotions-connections-027-chain-break-rust",
+      "wwb-v1-emotions-connections-030-rope-break",
+      "wwb-v1-emotions-connections-034-ripple-center",
+      "wwb-v1-emotions-connections-054-hub-network"
+    ],
+    "v1_effect_materials_fully_covered": [
+      "wwb-v1-textures-motion-fx-001-brush-black-01",
+      "wwb-v1-textures-motion-fx-002-brush-rust-01",
+      "wwb-v1-textures-motion-fx-005-brush-rust-diagonal",
+      "wwb-v1-textures-motion-fx-008-ink-bloom-01",
+      "wwb-v1-textures-motion-fx-010-ink-bloom-03",
+      "wwb-v1-textures-motion-fx-013-splatter-field-mixed",
+      "wwb-v1-textures-motion-fx-014-torn-edge-black-01",
+      "wwb-v1-textures-motion-fx-016-torn-edge-rust",
+      "wwb-v1-textures-motion-fx-018-dust-cloud-01",
+      "wwb-v1-textures-motion-fx-022-speed-lines-black",
+      "wwb-v1-textures-motion-fx-023-impact-burst-large",
+      "wwb-v1-textures-motion-fx-025-speed-impact-rust",
+      "wwb-v1-textures-motion-fx-028-smoke-cloud-large",
+      "wwb-v1-textures-motion-fx-029-swoosh-rust-crescent"
+    ],
+    "fx_v2_3d_fully_covered": [
+      "calendar",
+      "trash-can",
+      "pocket-watch",
+      "mirror",
+      "balance-scale",
+      "streetlamp",
+      "padlock",
+      "door",
+      "key",
+      "kettle",
+      "smartphone",
+      "chair"
+    ],
+    "fx_v2_2d_matterjs": [
+      "box2d",
+      "card2d",
+      "anchor2d",
+      "chain2d",
+      "lock2d",
+      "unlock2d",
+      "chat-bubble2d",
+      "notification2d",
+      "heart-sym2d",
+      "battery2d",
+      "phone2d",
+      "calendar2d",
+      "key2d",
+      "door2d",
+      "bridge2d"
+    ],
+    "fx_v2_particles_fully_covered": [
+      "dust-motes",
+      "ink-splash",
+      "chalk-dust",
+      "smoke-wisp",
+      "shatter-shards",
+      "gold-sparks",
+      "ink-drops"
+    ]
+  },
+  "seven_tool_ledger_planned": [
+    {
+      "tool": "Anime.js",
+      "cue": "Waiting for the right Monday / steal the steering wheel back",
+      "scene": "LS-01 / LS-10 / S1",
+      "asset_id": "calendar / kit-prop-02-steering-wheel",
+      "status": "Planned"
+    },
+    {
+      "tool": "Paper.js",
+      "cue": "I have to / I cannot -> I choose",
+      "scene": "LS-10 (402.96s-424.67s)",
+      "asset_id": "code-drawn strike-through & circle mask",
+      "status": "Planned"
+    },
+    {
+      "tool": "Matter.js",
+      "cue": "Blame the economy... upbringing... toxic people... algorithm... genetics",
+      "scene": "LS-06 (221.46s-229.30s) & S2",
+      "asset_id": "box2d, card2d, anchor2d, chain2d",
+      "status": "Planned"
+    },
+    {
+      "tool": "Three.js",
+      "cue": "11 landscape + 5 Short 3D metaphor beats",
+      "scene": "LS-01..LS-13, S1..S3",
+      "asset_id": "calendar, trash-can, pocket-watch, mirror, balance-scale, streetlamp, padlock, door, key, kettle, smartphone, chair",
+      "status": "Planned"
+    },
+    {
+      "tool": "Rapier",
+      "cue": "syllabus thrown in trash / balance scale / unlocked padlock / phone down",
+      "scene": "LS-02, LS-07, LS-09, LS-12, S3",
+      "asset_id": "trash-can, balance-scale, padlock, smartphone",
+      "status": "Planned"
+    },
+    {
+      "tool": "tsParticles",
+      "cue": "nobody is coming / excuse impacts / pressure steam / unlocked freedom",
+      "scene": "LS-01, LS-06, LS-09, LS-11, LS-13",
+      "asset_id": "dust-motes, ink-splash, chalk-dust, smoke-wisp, shatter-shards, gold-sparks, ink-drops",
+      "status": "Planned"
+    },
+    {
+      "tool": "Tone.js",
+      "cue": "offline SFX stem synced within +-1 frame to visual events",
+      "scene": "All 16:9 + 9:16 masters",
+      "asset_id": "tonejs_sfx_stem.wav",
+      "status": "Planned"
+    }
+  ],
+  "landscape_3d_beats": [
+    {
+      "id": "3D-01",
+      "time": "4.56s-10.50s",
+      "cue": "Waiting for the right Monday",
+      "object": "calendar",
+      "driver": "Anime.js",
+      "particles": "dust-motes"
+    },
+    {
+      "id": "3D-02",
+      "time": "97.56s-101.50s",
+      "cue": "The syllabus was thrown in the trash",
+      "object": "trash-can",
+      "driver": "Rapier",
+      "particles": "chalk-dust"
+    },
+    {
+      "id": "3D-03",
+      "time": "126.03s-134.91s",
+      "cue": "sitting at a train station holding a ticket",
+      "object": "pocket-watch",
+      "driver": "Anime.js",
+      "particles": "dust-motes"
+    },
+    {
+      "id": "3D-04",
+      "time": "200.43s-206.03s",
+      "cue": "look in the mirror and face the terrifying possibility",
+      "object": "mirror",
+      "driver": "Anime.js",
+      "particles": "shatter-shards"
+    },
+    {
+      "id": "3D-05",
+      "time": "245.94s-254.17s",
+      "cue": "hidden payoff of helplessness... emotional shield",
+      "object": "balance-scale",
+      "driver": "Rapier",
+      "particles": "chalk-dust"
+    },
+    {
+      "id": "3D-06",
+      "time": "295.46s-307.46s",
+      "cue": "giant spotlight shining over our heads... they are not",
+      "object": "streetlamp",
+      "driver": "Anime.js",
+      "particles": "dust-motes"
+    },
+    {
+      "id": "3D-07",
+      "time": "370.17s-376.68s",
+      "cue": "The door to the cage has been unlocked the entire time",
+      "object": "padlock+door",
+      "driver": "Rapier+Anime.js",
+      "particles": "gold-sparks"
+    },
+    {
+      "id": "3D-08",
+      "time": "435.75s-445.13s",
+      "cue": "own your choices... steal the steering wheel back",
+      "object": "key",
+      "driver": "Rapier",
+      "particles": "ink-splash"
+    },
+    {
+      "id": "3D-09",
+      "time": "480.79s-489.65s",
+      "cue": "Let the pressure build inside of you... Pressure is the fuel",
+      "object": "kettle",
+      "driver": "Anime.js",
+      "particles": "smoke-wisp"
+    },
+    {
+      "id": "3D-10",
+      "time": "541.21s-545.45s",
+      "cue": "Put the phone in another room",
+      "object": "smartphone",
+      "driver": "Rapier",
+      "particles": "chalk-dust"
+    },
+    {
+      "id": "3D-11",
+      "time": "606.96s-612.16s",
+      "cue": "the person you have been waiting for is sitting in your chair right now",
+      "object": "chair",
+      "driver": "Anime.js",
+      "particles": "gold-sparks"
+    }
+  ]
+}

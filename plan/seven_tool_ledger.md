@@ -1,0 +1,11 @@
+# Seven-Tool Coverage Ledger — Verified Local Kaggle Build
+
+| Tool | Package Version | Status | Scenes / Formats | Assets / IDs Used | Baked Output & Evidence |
+| --- | --- | --- | --- | --- | --- |
+| **Anime.js** | `animejs@3.2.2` | **PASSED** | 16:9 `S02`, `S42` + all 15 3D entrances | `kit-prop-02-steering-wheel`, 3D transforms | `work/fx_out/anime_tracks.json` (real `anime.timeline` sampled @ 30fps) |
+| **Paper.js** | `paper@0.12.18` | **PASSED** | 16:9 `S29`, `S37`, `S40`; Short 3 `S3_07` | Code-drawn ink strike-through, spotlight ring, cage arrow | 3 RGBA sequences (`paper_strike_language`, `paper_spotlight_circle`, `paper_cage_arrow`) |
+| **Matter.js** | `matter-js@0.20.0` | **PASSED** | 16:9 `S23`, `S44`; Short 2 `S2_06` | FX v2.4 `box2d`, `card2d`, `anchor2d`, `phone2d`, `chain2d`, `battery2d`, `chat-bubble2d`, `heart-sym2d`, `notification2d` | 3 RGBA sequences with verified contacts (`matter_blame_stack_16x9`, `matter_blame_stack_9x16`, `matter_sympathy_rain_16x9`) |
+| **Three.js** | `three@0.186.1` | **PASSED** | 11 landscape scenes + 4 native 9:16 Short scenes | FX v2.4 `calendar`, `trash-can`, `pocket-watch`, `mirror`, `balance-scale`, `streetlamp`, `padlock`, `door`, `key`, `kettle`, `smartphone`, `chair` | 15 RGBA sequences (`460×460` 16:9 + `400×400` 9:16) with AgX + outlines + shadows |
+| **Rapier** | `@dimforge/rapier3d-compat@0.21.0` | **PASSED** | 16:9 `S11`, `S25`, `S37`, `S42`, `S51`; Short 3 `S3_07` | `trash-can`, `balance-scale`, `padlock+door`, `key`, `smartphone` | 6 fixed-step rigid-body drop/contact/settle simulations landed on cue |
+| **tsParticles** | `tsparticles@3.8.1` (`loadFull`) | **PASSED** | 16:9 `S02`, `S06`, `S11`, `S14`, `S21`, `S23`, `S25`, `S29`, `S34`, `S37`, `S42`, `S44`, `S46`, `S51`, `S53`, `S54`, `S57`; Shorts 1–3 | FX v2.4 `dust-motes`, `ink-splash`, `chalk-dust`, `smoke-wisp`, `shatter-shards`, `gold-sparks`, `ink-drops` | 10/10 RGBA sequences, 100% non-zero rendered alpha frames verified |
+| **Tone.js** | `tone@15.0.4` (`Tone.Offline`) | **PASSED** | 16:9 + Short 1, 2, 3 audio masters | Offline-synthesized thuds, ticks, scratches, clicks, final chime | 4 lossless 48kHz WAV stems (168 + 18 + 21 + 19 synced events, peak 0.27–0.32) |

@@ -1,0 +1,9 @@
+.env
+*.env
+node_modules/
+work/
+inputs/
+audio/
+deliverables/
+release_bundle/
+__pycache__/

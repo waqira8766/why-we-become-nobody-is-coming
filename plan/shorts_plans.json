@@ -1,0 +1,593 @@
+{
+  "short1": {
+    "id": "short1",
+    "title": "Nobody Is Coming to Save You",
+    "topic": "THE WAITING ROOM TRAP",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "source_t0": 0.08,
+    "source_t1": 43.85,
+    "vo_end": 43.77,
+    "end_card_dur": 2.5,
+    "total": 46.27,
+    "scenes": [
+      {
+        "i": 0,
+        "key": "S1_01",
+        "start": 0.0,
+        "end": 4.48,
+        "art": "S1-01-1",
+        "kind": "quote",
+        "title": "Still Waiting",
+        "labels": [
+          {
+            "text": "Somewhere in your mind...",
+            "t": 3.36
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": "part_dust_paper"
+      },
+      {
+        "i": 1,
+        "key": "S1_02",
+        "start": 4.48,
+        "end": 7.68,
+        "art": "S1-01-2",
+        "kind": "list",
+        "title": "Waiting For...",
+        "labels": [
+          {
+            "text": "The right Monday",
+            "t": 5.04
+          },
+          {
+            "text": "A lucky break",
+            "t": 6.96
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": "fx3d_calendar_9x16",
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 2,
+        "key": "S1_03",
+        "start": 7.68,
+        "end": 12.08,
+        "art": "S1-01-4",
+        "kind": "quote",
+        "title": "Struggling Alone",
+        "labels": [
+          {
+            "text": "Waiting for someone to notice",
+            "t": 9.12
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 3,
+        "key": "S1_04",
+        "start": 12.08,
+        "end": 15.55,
+        "art": "S1-02-1",
+        "kind": "arrow",
+        "title": "The Rescue Door",
+        "labels": [
+          {
+            "text": "Walk through that door",
+            "t": 12.08
+          },
+          {
+            "text": "Pull you out",
+            "t": 13.76
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": "fx3d_door_9x16",
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 4,
+        "key": "S1_05",
+        "start": 15.55,
+        "end": 22.83,
+        "art": "S1-02-2",
+        "kind": "vs",
+        "title": "The Mask",
+        "labels": [
+          {
+            "text": "Independent",
+            "t": 19.235
+          },
+          {
+            "text": "Grinding",
+            "t": 21.875
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 5,
+        "key": "S1_06",
+        "start": 22.83,
+        "end": 33.05,
+        "art": "S1-02-4",
+        "kind": "chips",
+        "title": "Quietly Hoping",
+        "labels": [
+          {
+            "text": "Mentor",
+            "t": 26.115
+          },
+          {
+            "text": "Partner",
+            "t": 27.155
+          },
+          {
+            "text": "Motivation",
+            "t": 28.755
+          },
+          {
+            "text": "Luck",
+            "t": 30.195
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 6,
+        "key": "S1_07",
+        "start": 33.05,
+        "end": 39.13,
+        "art": "S1-03-1",
+        "kind": "big",
+        "title": "Brutal Truth",
+        "labels": [
+          {
+            "text": "NOBODY IS COMING",
+            "t": 37.85
+          }
+        ],
+        "dark": true,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": "part_ink_splash_dark"
+      },
+      {
+        "i": 7,
+        "key": "S1_08",
+        "start": 39.13,
+        "end": 43.77,
+        "art": "S1-03-4",
+        "kind": "strike",
+        "title": "Not One Of Them",
+        "labels": [
+          {
+            "text": "Friends & Family",
+            "t": 39.69
+          },
+          {
+            "text": "Your Boss",
+            "t": 42.01
+          },
+          {
+            "text": "The Universe",
+            "t": 43.37
+          }
+        ],
+        "dark": true,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      }
+    ]
+  },
+  "short2": {
+    "id": "short2",
+    "title": "The Hidden Ego Shield",
+    "topic": "WHY VICTIMHOOD FEELS SAFE",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "source_t0": 185.38,
+    "source_t1": 234.66,
+    "vo_end": 49.28,
+    "end_card_dur": 2.5,
+    "total": 51.78,
+    "scenes": [
+      {
+        "i": 0,
+        "key": "S2_01",
+        "start": 0.0,
+        "end": 5.03,
+        "art": "S2-01-1",
+        "kind": "quote",
+        "title": "Drop Every Excuse",
+        "labels": [
+          {
+            "text": "Decide to go all in",
+            "t": 3.995
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 1,
+        "key": "S2_02",
+        "start": 5.03,
+        "end": 12.89,
+        "art": "S2-01-4",
+        "kind": "arrow",
+        "title": "100% Effort",
+        "labels": [
+          {
+            "text": "Effort, focus & time",
+            "t": 7.195
+          },
+          {
+            "text": "Nowhere to hide",
+            "t": 11.45
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 2,
+        "key": "S2_03",
+        "start": 12.89,
+        "end": 20.97,
+        "art": "S2-02-2",
+        "kind": "quote",
+        "title": "Direct Ego Hit",
+        "labels": [
+          {
+            "text": "Look in the mirror",
+            "t": 15.77
+          },
+          {
+            "text": "Not good enough yet",
+            "t": 19.69
+          }
+        ],
+        "dark": true,
+        "layout": "std",
+        "chapter": 1,
+        "fx": "fx3d_mirror_9x16",
+        "fx_extra": null,
+        "particles": "part_shatter_dark"
+      },
+      {
+        "i": 3,
+        "key": "S2_04",
+        "start": 20.97,
+        "end": 30.74,
+        "art": "S2-02-4",
+        "kind": "vs",
+        "title": "Brain's #1 Job",
+        "labels": [
+          {
+            "text": "Make you succeed",
+            "t": 26.495
+          },
+          {
+            "text": "Protect your ego",
+            "t": 28.735
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 4,
+        "key": "S2_05",
+        "start": 30.74,
+        "end": 36.08,
+        "art": "S2-03-1",
+        "kind": "quote",
+        "title": "The Quiet Deal",
+        "labels": [
+          {
+            "text": "Do not try too hard",
+            "t": 34.96
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 5,
+        "key": "S2_06",
+        "start": 36.08,
+        "end": 44.08,
+        "art": "S2-03-3",
+        "kind": "list",
+        "title": "Blame Everything",
+        "labels": [
+          {
+            "text": "Economy & Upbringing",
+            "t": 36.56
+          },
+          {
+            "text": "Toxic people",
+            "t": 39.28
+          },
+          {
+            "text": "Algorithm & Genetics",
+            "t": 41.68
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": "matter_blame_stack_9x16",
+        "fx_extra": null,
+        "particles": "part_chalk_dust_paper"
+      },
+      {
+        "i": 6,
+        "key": "S2_07",
+        "start": 44.08,
+        "end": 49.28,
+        "art": "S2-04-4",
+        "kind": "big",
+        "title": "Untouched Potential",
+        "labels": [
+          {
+            "text": "EGO PROTECTED",
+            "t": 47.365
+          },
+          {
+            "text": "As long as blame stays outside",
+            "t": 45.2
+          }
+        ],
+        "dark": true,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      }
+    ]
+  },
+  "short3": {
+    "id": "short3",
+    "title": "The Unlocked Cage",
+    "topic": "NOBODY IS WATCHING YOU",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "source_t0": 335.8,
+    "source_t1": 376.68,
+    "vo_end": 40.88,
+    "end_card_dur": 2.5,
+    "total": 43.38,
+    "scenes": [
+      {
+        "i": 0,
+        "key": "S3_01",
+        "start": 0.0,
+        "end": 6.56,
+        "art": "S3-01-1",
+        "kind": "question",
+        "title": "Flip the Reality",
+        "labels": [
+          {
+            "text": "Nobody saving you. Nobody watching.",
+            "t": 2.32
+          }
+        ],
+        "dark": true,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 1,
+        "key": "S3_02",
+        "start": 6.56,
+        "end": 12.35,
+        "art": "S3-01-2",
+        "kind": "big",
+        "title": "What It Means",
+        "labels": [
+          {
+            "text": "COMPLETELY FREE",
+            "t": 7.44
+          },
+          {
+            "text": "No permission needed",
+            "t": 10.48
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": "part_gold_sparks_paper"
+      },
+      {
+        "i": 2,
+        "key": "S3_03",
+        "start": 12.35,
+        "end": 15.88,
+        "art": "S3-01-4",
+        "kind": "quote",
+        "title": "Start Building",
+        "labels": [
+          {
+            "text": "No need to wait for applause",
+            "t": 13.635
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 3,
+        "key": "S3_04",
+        "start": 15.88,
+        "end": 24.61,
+        "art": "S3-02-1",
+        "kind": "chips",
+        "title": "Zero Fear of Failing",
+        "labels": [
+          {
+            "text": "New skill",
+            "t": 18.915
+          },
+          {
+            "text": "Business",
+            "t": 20.275
+          },
+          {
+            "text": "Get in shape",
+            "t": 21.075
+          },
+          {
+            "text": "Walk away",
+            "t": 22.035
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 4,
+        "key": "S3_05",
+        "start": 24.61,
+        "end": 29.73,
+        "art": "S3-02-4",
+        "kind": "arrow",
+        "title": "Indifference = Power",
+        "labels": [
+          {
+            "text": "Feels alone",
+            "t": 27.09
+          },
+          {
+            "text": "Ultimate cheat code",
+            "t": 28.61
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 5,
+        "key": "S3_06",
+        "start": 29.73,
+        "end": 34.37,
+        "art": "S3-03-1",
+        "kind": "vs",
+        "title": "Two Sides",
+        "labels": [
+          {
+            "text": "No one rescues you",
+            "t": 30.69
+          },
+          {
+            "text": "No one stops you",
+            "t": 32.93
+          }
+        ],
+        "dark": false,
+        "layout": "std",
+        "chapter": 1,
+        "fx": null,
+        "fx_extra": null,
+        "particles": null
+      },
+      {
+        "i": 6,
+        "key": "S3_07",
+        "start": 34.37,
+        "end": 40.88,
+        "art": "S3-03-4",
+        "kind": "quote",
+        "title": "The Unlocked Cage",
+        "labels": [
+          {
+            "text": "Unlocked the entire time",
+            "t": 35.73
+          },
+          {
+            "text": "Open it yourself",
+            "t": 40.075
+          }
+        ],
+        "dark": true,
+        "layout": "std",
+        "chapter": 1,
+        "fx": "fx3d_padlock_door_9x16",
+        "fx_extra": "paper_cage_arrow",
+        "particles": "part_gold_sparks_dark"
+      }
+    ]
+  }
+}

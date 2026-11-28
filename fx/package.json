@@ -1,0 +1,17 @@
+{
+  "name": "wwb-nobody-is-coming-fx",
+  "private": true,
+  "type": "module",
+  "description": "Seven-tool JS/3D FX baker for Why We Become: Three.js, Rapier, Anime.js, Paper.js, Matter.js, tsParticles, Tone.js",
+  "dependencies": {
+    "three": "0.186.1",
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "animejs": "3.2.2",
+    "paper": "0.12.18",
+    "matter-js": "0.20.0",
+    "@tsparticles/engine": "3.8.1",
+    "tsparticles": "3.8.1",
+    "tone": "15.0.4",
+    "playwright-core": "1.52.0"
+  }
+}

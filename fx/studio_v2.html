@@ -1,0 +1,441 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+  canvas { display: block; background: transparent; }
+  #tsp { position: fixed; left: 0; top: 0; width: 720px; height: 460px; background: transparent; }
+</style>
+<script src="/node_modules/animejs/lib/anime.min.js"></script>
+<script src="/node_modules/paper/dist/paper-full.min.js"></script>
+<script src="/node_modules/matter-js/build/matter.min.js"></script>
+<script src="/node_modules/tone/build/Tone.js"></script>
+<script src="/node_modules/tsparticles/tsparticles.bundle.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/node_modules/three/build/three.module.js",
+    "three/addons/": "/node_modules/three/examples/jsm/",
+    "@dimforge/rapier3d-compat": "/node_modules/@dimforge/rapier3d-compat/dist/rapier.mjs"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="c2d" width="790" height="400"></canvas>
+<div id="tsp"></div>
+<script type="module">
+import * as THREE from 'three';
+import RAPIER from '@dimforge/rapier3d-compat';
+import { buildObject, frameCamera, applyMotion, objectBounds } from '/fx-library-v2/src/build3d.js';
+import { setupLighting, makeRenderer, clearMatCache, fitShadow } from '/fx-library-v2/src/style.js';
+import { BY_ID } from '/fx-library-v2/assets3d/index.js';
+import { BY_ID2D } from '/fx-library-v2/assets2d/index.js';
+import { draw2d } from '/fx-library-v2/src/build2d.js';
+import PRESETS from '/fx-library-v2/particles/presets.js';
+
+const tsParticles = window.tsParticles;
+const loadFull = window.loadFull;
+
+let rapierReady = null;
+async function getRapier() {
+  if (!rapierReady) rapierReady = RAPIER.init().then(() => RAPIER);
+  return rapierReady;
+}
+
+let tspInited = false;
+async function ensureTsp() {
+  if (!tspInited) {
+    await loadFull(tsParticles);
+    tspInited = true;
+  }
+}
+
+// ---------- 1. UPGRADED STUDIO THREE.JS + RAPIER + ANIME.JS 3D BAKER ----------
+let r3d = null, sc3d = null, cam3d = null, lightRig = null, cur3d = null;
+function init3d(W, H, theme) {
+  if (r3d) { r3d.dispose(); r3d.domElement.remove(); }
+  r3d = makeRenderer(W, H);
+  r3d.setClearColor(0x000000, 0);
+  r3d.toneMappingExposure = theme === 'obsidian' ? 1.18 : 1.06;
+  r3d.domElement.id = 'c3d';
+  r3d.domElement.style.background = 'transparent';
+  document.body.prepend(r3d.domElement);
+  sc3d = new THREE.Scene();
+  sc3d.background = null;
+  cam3d = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.01, 100);
+  lightRig = setupLighting(sc3d, theme);
+  // Add subtle warm editorial rim light for crisp 3D depth separation on both paper & obsidian
+  const warmRim = new THREE.DirectionalLight(theme === 'obsidian' ? 0xE8B33A : 0xFFE8C8, theme === 'obsidian' ? 0.95 : 0.45);
+  warmRim.position.set(-2.5, 2.2, -2.0);
+  sc3d.add(warmRim);
+  const gnd = sc3d.getObjectByName('fx-ground');
+  if (gnd) gnd.visible = false;
+}
+
+async function simulateRapierDrop(built, spec, nFrames, dropHeight, cueFrame, tiltDeg = 0, lockUpright = false) {
+  const R = await getRapier();
+  const world = new R.World({ x: 0, y: -9.81, z: 0 });
+  world.timestep = 1 / 60;
+  world.numSolverIterations = 10;
+  const ground = world.createRigidBody(R.RigidBodyDesc.fixed().setTranslation(0, -0.5, 0));
+  world.createCollider(R.ColliderDesc.cuboid(30, 0.5, 30).setFriction(0.92).setRestitution(0.14), ground);
+
+  const bSpec = built.bodies[0];
+  const startY = dropHeight;
+  let desc = R.RigidBodyDesc.dynamic()
+    .setTranslation(0, startY, 0)
+    .setLinearDamping(0.20)
+    .setAngularDamping(1.1);
+  if (lockUpright) desc = desc.lockRotations();
+  const body = world.createRigidBody(desc);
+  if (tiltDeg && !lockUpright) {
+    const rad = (tiltDeg * Math.PI) / 180;
+    body.setRotation({ x: 0, y: 0, z: Math.sin(rad / 2), w: Math.cos(rad / 2) }, true);
+  }
+  if (bSpec && bSpec.colliders.length) {
+    for (const c of bSpec.colliders) {
+      let cd;
+      if (c.type === 'cuboid') cd = R.ColliderDesc.cuboid(...c.args);
+      else if (c.type === 'ball') cd = R.ColliderDesc.ball(c.args[0]);
+      else if (c.type === 'cylinder') cd = R.ColliderDesc.cylinder(c.args[0], c.args[1]);
+      else if (c.type === 'hull') cd = R.ColliderDesc.convexHull(c.args[0]) || R.ColliderDesc.cuboid(0.08, 0.08, 0.08);
+      else cd = R.ColliderDesc.cuboid(0.08, 0.08, 0.08);
+      cd.setDensity(c.density ?? 500).setFriction(0.85).setRestitution(0.16);
+      cd.setTranslation(...c.pos);
+      cd.setRotation({ x: c.quat[0], y: c.quat[1], z: c.quat[2], w: c.quat[3] });
+      world.createCollider(cd, body);
+    }
+  } else {
+    world.createCollider(R.ColliderDesc.cuboid(0.14, 0.14, 0.14).setRestitution(0.16), body);
+  }
+
+  const rawTrack = [];
+  let contactIdx = -1;
+  let settleIdx = -1;
+  for (let f = 0; f < nFrames + 36; f++) {
+    world.step();
+    world.step();
+    const tr = body.translation();
+    const q = body.rotation();
+    const v = body.linvel();
+    const spd = Math.hypot(v.x, v.y, v.z);
+    if (contactIdx < 0 && tr.y <= 0.03) contactIdx = f;
+    if (contactIdx >= 0 && settleIdx < 0 && spd < 0.025) settleIdx = f;
+    rawTrack.push({ y: Math.max(0, tr.y), qx: q.x, qy: q.y, qz: q.z, qw: q.w });
+  }
+  const dropStart = contactIdx >= 0 ? Math.max(0, cueFrame - contactIdx) : 0;
+  const track = [];
+  for (let f = 0; f < nFrames; f++) {
+    if (f < dropStart) {
+      track.push({ y: startY, qx: 0, qy: 0, qz: 0, qw: 1, hidden: f < Math.max(0, dropStart - 4) });
+    } else {
+      const idx = Math.min(rawTrack.length - 1, f - dropStart);
+      track.push({ ...rawTrack[idx], hidden: false });
+    }
+  }
+  return {
+    track,
+    contactFrame: contactIdx >= 0 ? dropStart + contactIdx : cueFrame,
+    settleFrame: settleIdx >= 0 ? dropStart + settleIdx : Math.min(nFrames - 1, cueFrame + 14),
+  };
+}
+
+function sampleAnime3d(nFrames, fps, mode) {
+  const s = { scale: 0.0, rotY: -0.45, liftY: 0.22, opacity: 0.0, tiltZ: 0.0, shakeX: 0.0 };
+  const tl = window.anime.timeline({ autoplay: false });
+  if (mode === 'turn') {
+    tl.add({ targets: s, scale: [0.22, 1.05, 1.0], opacity: [0, 1], rotY: [-0.52, 0.24], liftY: [0.16, 0], duration: 640, easing: 'cubicBezier(0.2, 0, 0, 1)' })
+      .add({ targets: s, rotY: [0.24, -0.18, 0.14], duration: 2400, easing: 'easeInOutSine' });
+  } else if (mode === 'kettle') {
+    tl.add({ targets: s, scale: [0.25, 1.04, 1.0], opacity: [0, 1], rotY: [-0.28, 0.14], liftY: [0.12, 0], duration: 540, easing: 'cubicBezier(0.2, 0, 0, 1)' })
+      .add({ targets: s, shakeX: [0, 0.014, -0.014, 0.016, -0.016, 0.012, -0.012, 0], tiltZ: [0, 0.04, -0.04, 0.05, -0.05, 0], duration: 2000, easing: 'linear' });
+  } else if (mode === 'scale_tip') {
+    tl.add({ targets: s, scale: [0.2, 1.02, 1.0], opacity: [0, 1], rotY: [-0.25, 0.12], duration: 550, easing: 'cubicBezier(0.2, 0, 0, 1)' })
+      .add({ targets: s, tiltZ: [0, -0.14, 0.05, -0.10], duration: 1800, easing: 'easeInOutQuad' });
+  } else if (mode === 'door_unlock') {
+    tl.add({ targets: s, scale: [0.35, 1.0], opacity: [0, 1], rotY: [-0.22, 0.08], duration: 520, easing: 'cubicBezier(0.2, 0, 0, 1)' })
+      .add({ targets: s, rotY: [0.08, -0.16], duration: 2200, easing: 'easeInOutSine' });
+  } else {
+    tl.add({ targets: s, scale: [0.2, 1.05, 1.0], opacity: [0, 1], rotY: [-0.32, 0.14], liftY: [0.12, 0], duration: 580, easing: 'cubicBezier(0.05, 0.7, 0.1, 1)' })
+      .add({ targets: s, rotY: [0.14, -0.14, 0.10], duration: 2200, easing: 'easeInOutSine' });
+  }
+  const out = [];
+  for (let f = 0; f < nFrames; f++) {
+    tl.seek((f / fps) * 1000);
+    out.push({ ...s });
+  }
+  return out;
+}
+
+window.STUDIO = {
+  ready: true,
+  async bake3dInit(job) {
+    const { id, ids, theme, W, H, nFrames, fps, mode, cueFrame, elev, azim, pad } = job;
+    init3d(W, H, theme);
+    clearMatCache();
+    const objIds = ids || [id];
+    const root = new THREE.Group();
+    const builtList = [];
+    for (let i = 0; i < objIds.length; i++) {
+      const spec = BY_ID[objIds[i]];
+      if (!spec) throw new Error('Unknown 3D object: ' + objIds[i]);
+      const built = buildObject(spec, theme, {});
+      // Special heroic layout for door + padlock: door stands tall upright center-right, padlock sits in front-left and drops!
+      if (objIds.length === 2 && objIds[0] === 'padlock' && objIds[1] === 'door') {
+        if (i === 0) {
+          built.group.position.set(-0.34, 0, 0.25);
+          built.group.scale.setScalar(1.35);
+        } else {
+          built.group.position.set(0.14, 0, -0.05);
+        }
+      }
+      root.add(built.group);
+      builtList.push({ spec, built });
+    }
+    cur3d = { root, builtList, job };
+    sc3d.add(root);
+
+    const cam = builtList[builtList.length - 1].spec.cam || {};
+    frameCamera(cam3d, root, {
+      elev: elev ?? cam.elevQ ?? 18,
+      azim: azim ?? cam.azimQ ?? -30,
+      pad: pad ?? 1.24,
+    });
+    const bx = objectBounds(root);
+    fitShadow(lightRig, bx);
+    const baseSize = bx.getSize(new THREE.Vector3());
+
+    let rapierInfo = null;
+    if (mode === 'rapier' || mode === 'door_unlock') {
+      // For door_unlock, ONLY the padlock (index 0) drops dynamically while the door stays upright and swings open!
+      const lockUpright = (id === 'trash-can' || id === 'balance-scale' || id === 'smartphone');
+      const tiltDeg = (id === 'key') ? 16 : (mode === 'door_unlock' ? 18 : 6);
+      rapierInfo = await simulateRapierDrop(builtList[0].built, builtList[0].spec, nFrames, 0.44, cueFrame ?? 16, tiltDeg, lockUpright);
+    }
+    const animeTrack = sampleAnime3d(nFrames, fps, mode || 'turn');
+    cur3d.rapierInfo = rapierInfo;
+    cur3d.animeTrack = animeTrack;
+    cur3d.baseW = Math.max(55, Math.min(W * 0.44, baseSize.x * W * 0.42));
+    return {
+      ok: true,
+      contactFrame: rapierInfo ? rapierInfo.contactFrame : (cueFrame ?? 10),
+      settleFrame: rapierInfo ? rapierInfo.settleFrame : Math.min(nFrames - 1, 22),
+    };
+  },
+  bake3dFrame(f) {
+    const { root, builtList, job, rapierInfo, animeTrack, baseW } = cur3d;
+    const t = f / job.fps;
+    const tr = animeTrack[Math.min(f, animeTrack.length - 1)];
+    for (const { spec, built } of builtList) {
+      applyMotion(spec, built.group, t);
+    }
+    let lift = 0;
+    if (job.mode === 'door_unlock' && rapierInfo && builtList.length === 2) {
+      // Door stays anchored upright and swings open; padlock drops & bounces off with Rapier!
+      const padGrp = builtList[0].built.group;
+      const rp = rapierInfo.track[Math.min(f, rapierInfo.track.length - 1)];
+      padGrp.position.y = rp.y;
+      padGrp.quaternion.set(rp.qx, rp.qy, rp.qz, rp.qw);
+      padGrp.visible = !rp.hidden;
+      root.scale.setScalar(Math.max(0.01, tr.scale));
+      root.rotation.y = tr.rotY;
+      lift = Math.max(0, rp.y * 0.4);
+    } else if (rapierInfo) {
+      const rp = rapierInfo.track[Math.min(f, rapierInfo.track.length - 1)];
+      root.position.y = rp.y;
+      root.quaternion.set(rp.qx, rp.qy, rp.qz, rp.qw);
+      root.rotation.y += tr.rotY * 0.4;
+      if (job.mode === 'scale_tip') root.rotation.z += tr.tiltZ;
+      root.visible = !rp.hidden;
+      lift = Math.max(0, rp.y);
+    } else {
+      root.visible = true;
+      root.scale.setScalar(Math.max(0.01, tr.scale));
+      root.position.set(tr.shakeX || 0, tr.liftY, 0);
+      root.rotation.set(0, tr.rotY + Math.sin(t * 1.45) * 0.08, tr.tiltZ || 0);
+      lift = Math.max(0, tr.liftY);
+    }
+    r3d.render(sc3d, cam3d);
+    return {
+      dataUrl: r3d.domElement.toDataURL('image/png'),
+      shadow: { x: job.W * 0.5, y: job.H * 0.87, w: baseW * Math.max(0.25, tr.scale), lift, op: root.visible ? 0.28 * tr.opacity : 0 },
+    };
+  },
+
+  // ---------- 2. ANIME.JS CHOREOGRAPHY TRACKS ----------
+  bakeAnimeTracks(fps = 30) {
+    const wheel = { rotDeg: -42, scale: 0.2, alpha: 0 };
+    const tlW = window.anime.timeline({ autoplay: false });
+    tlW.add({ targets: wheel, scale: [0.2, 1.07, 1.0], alpha: [0, 1], rotDeg: [-42, 14], duration: 540, easing: 'cubicBezier(0.2, 0, 0, 1)' })
+       .add({ targets: wheel, rotDeg: [14, -18, 0], duration: 1500, easing: 'easeInOutSine' });
+    const wheelFrames = [];
+    for (let f = 0; f < 135; f++) { tlW.seek((f / fps) * 1000); wheelFrames.push({ ...wheel }); }
+
+    const shield = { scaleX: 0.3, scaleY: 1.2, alpha: 0, rotDeg: -10 };
+    const tlS = window.anime.timeline({ autoplay: false });
+    tlS.add({ targets: shield, scaleX: [0.3, 1.08, 1.0], scaleY: [1.2, 0.94, 1.0], alpha: [0, 1], rotDeg: [-10, 2, 0], duration: 480, easing: 'cubicBezier(0.05, 0.7, 0.1, 1)' });
+    const shieldFrames = [];
+    for (let f = 0; f < 90; f++) { tlS.seek((f / fps) * 1000); shieldFrames.push({ ...shield }); }
+
+    return { anime_steering_wheel: wheelFrames, anime_shield_pop: shieldFrames };
+  },
+
+  // ---------- 3. PAPER.JS EXPRESSIVE INK ATTENTION LAYERS ----------
+  bakePaperJob(job) {
+    const { kind, W, H, nFrames, dark } = job;
+    const canvas = document.getElementById('c2d');
+    canvas.width = W; canvas.height = H;
+    window.paper.setup(canvas);
+    const inkCol = dark ? '#F2EBDD' : '#2A2622';
+    const rustCol = '#C8623C';
+    const goldCol = '#E8B33A';
+    const frames = [];
+
+    for (let f = 0; f < nFrames; f++) {
+      const p = f / Math.max(1, nFrames - 1);
+      window.paper.project.clear();
+      if (kind === 'strike_language') {
+        const p1 = Math.min(1, p / 0.32);
+        const s1 = new window.paper.Path([new window.paper.Point(28, 195), new window.paper.Point(175, 128), new window.paper.Point(322, 58)]);
+        s1.strokeColor = inkCol; s1.strokeWidth = 10; s1.strokeCap = 'round'; s1.smooth();
+        s1.dashArray = [s1.length * p1, s1.length + 10];
+        if (p > 0.16) {
+          const p1b = Math.min(1, (p - 0.16) / 0.20);
+          const s2 = new window.paper.Path([new window.paper.Point(38, 66), new window.paper.Point(180, 134), new window.paper.Point(314, 196)]);
+          s2.strokeColor = inkCol; s2.strokeWidth = 9; s2.strokeCap = 'round'; s2.smooth();
+          s2.dashArray = [s2.length * p1b, s2.length + 10];
+        }
+        if (p > 0.40) {
+          const p2 = Math.min(1, (p - 0.40) / 0.36);
+          const cx = W * 0.74, cy = H * 0.47, rx = 180, ry = 108;
+          const pts = [];
+          for (let k = 0; k <= Math.floor(52 * p2); k++) {
+            const a = -Math.PI * 0.65 + (k / 52) * Math.PI * 2.15;
+            const wob = Math.sin(k * 0.7) * 4.0;
+            pts.push(new window.paper.Point(cx + Math.cos(a) * (rx + wob), cy + Math.sin(a) * (ry + wob)));
+          }
+          if (pts.length > 1) {
+            const ring = new window.paper.Path(pts);
+            ring.strokeColor = rustCol; ring.strokeWidth = 9; ring.strokeCap = 'round'; ring.smooth();
+          }
+        }
+      } else if (kind === 'spotlight_circle') {
+        const cx = W * 0.5, cy = H * 0.5;
+        const alive = p < 0.70;
+        const fade = alive ? Math.min(1, p / 0.16) : Math.max(0, 1 - (p - 0.70) / 0.22);
+        const rad = 165 - Math.min(1, p / 0.65) * 30;
+        const c = new window.paper.Path.Circle(new window.paper.Point(cx, cy), rad);
+        c.strokeColor = goldCol; c.strokeWidth = 7; c.dashArray = [20, 12]; c.opacity = fade;
+        c.rotate(p * 48, new window.paper.Point(cx, cy));
+        if (!alive) {
+          const ps = Math.min(1, (p - 0.70) / 0.22);
+          const sl = new window.paper.Path([new window.paper.Point(cx - 140, cy + 125), new window.paper.Point(cx + 140, cy - 125)]);
+          sl.strokeColor = rustCol; sl.strokeWidth = 11; sl.strokeCap = 'round';
+          sl.dashArray = [sl.length * ps, sl.length + 10];
+        }
+      } else if (kind === 'cage_arrow') {
+        const p1 = Math.min(1, p / 0.52);
+        const curve = new window.paper.Path([
+          new window.paper.Point(36, H * 0.72),
+          new window.paper.Point(W * 0.44, H * 0.22),
+          new window.paper.Point(W * 0.85, H * 0.45),
+        ]);
+        curve.smooth(); curve.strokeColor = rustCol; curve.strokeWidth = 9; curve.strokeCap = 'round';
+        curve.dashArray = [curve.length * p1, curve.length + 10];
+        if (p1 > 0.88) {
+          const head = new window.paper.Path([
+            new window.paper.Point(W * 0.75, H * 0.30),
+            new window.paper.Point(W * 0.86, H * 0.45),
+            new window.paper.Point(W * 0.73, H * 0.56),
+          ]);
+          head.strokeColor = rustCol; head.strokeWidth = 9; head.strokeCap = 'round'; head.strokeJoin = 'round';
+        }
+      }
+      window.paper.view.draw();
+      frames.push(canvas.toDataURL('image/png'));
+    }
+    return frames;
+  },
+
+  // ---------- 4. CHUNKY HIGH-DETAIL MATTER.JS 2D PHYSICS BAKER ----------
+  bakeMatterJob(job) {
+    const { items, W, H, nFrames, dark } = job;
+    const Matter = window.Matter;
+    const themeName = dark ? 'obsidian' : 'paper';
+
+    const sprites = {};
+    for (const it of items) {
+      if (!sprites[it.id]) {
+        const spec = BY_ID2D[it.id];
+        if (!spec) throw new Error('Unknown 2D object: ' + it.id);
+        const sc = document.createElement('canvas');
+        sc.width = 320; sc.height = 320;
+        const sctx = sc.getContext('2d');
+        sctx.clearRect(0, 0, 320, 320);
+        draw2d(sctx, spec, themeName, { bg: false, size: 320, groundY: 288, steps: 120 });
+        sprites[it.id] = sc;
+      }
+    }
+
+    const engine = Matter.Engine.create({ gravity: { x: 0, y: 1.25 }, positionIterations: 12, velocityIterations: 10 });
+    const groundY = H - 22;
+    const ground = Matter.Bodies.rectangle(W / 2, groundY + 25, W + 200, 50, { isStatic: true, friction: 0.95, restitution: 0.08 });
+    const wallL = Matter.Bodies.rectangle(-20, H / 2, 40, H * 2, { isStatic: true });
+    const wallR = Matter.Bodies.rectangle(W + 20, H / 2, 40, H * 2, { isStatic: true });
+    Matter.Composite.add(engine.world, [ground, wallL, wallR]);
+
+    const activeBodies = [];
+    const canvas = document.getElementById('c2d');
+    canvas.width = W; canvas.height = H;
+    const ctx = canvas.getContext('2d');
+    const frames = [];
+    const contacts = [];
+
+    for (let f = 0; f < nFrames; f++) {
+      for (const it of items) {
+        if (it.spawnFrame === f) {
+          const bw = it.bw || 145, bh = it.bh || 115;
+          const b = Matter.Bodies.rectangle(it.x, it.y, bw, bh, {
+            friction: 0.9, frictionAir: 0.02, restitution: 0.12, angle: (it.tilt || 0) * Math.PI / 180,
+          });
+          Matter.Composite.add(engine.world, b);
+          activeBodies.push({ body: b, it, hit: false });
+        }
+      }
+      Matter.Engine.update(engine, 1000 / 60);
+      Matter.Engine.update(engine, 1000 / 60);
+
+      for (const ab of activeBodies) {
+        if (!ab.hit && ab.body.position.y > groundY - (ab.it.bh || 115) * 0.65) {
+          ab.hit = true;
+          contacts.push({ id: ab.it.id, frame: f });
+        }
+      }
+
+      ctx.clearRect(0, 0, W, H);
+      // Draw subtle hand-inked ground shelf line under physics stack
+      ctx.strokeStyle = dark ? 'rgba(242,235,221,0.28)' : 'rgba(42,38,34,0.28)';
+      ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(40, groundY); ctx.lineTo(W - 40, groundY); ctx.stroke();
+
+      for (const ab of activeBodies) {
+        const { body, it } = ab;
+        const spr = sprites[it.id];
+        const drawSz = it.drawSize || 182;
+        ctx.save();
+        ctx.translate(body.position.x, body.position.y);
+        ctx.rotate(body.angle);
+        ctx.drawImage(spr, -drawSz / 2, -drawSz / 2, drawSz, drawSz);
+        ctx.restore();
+      }
+      frames.push(canvas.toDataURL('image/png'));
+    }
+    Matter.Engine.clear(engine);
+    return { frames, contacts };
+  },
+};
+</script>
+</body>
+</html>

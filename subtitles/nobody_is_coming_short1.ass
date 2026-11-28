@@ -1,0 +1,143 @@
+[Script Info]
+Title: nobody_is_coming_short1
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Montserrat ExtraBold,62,&H00FFFFFF,&H00FFFFFF,&H0016150F,&H80000000,1,0,0,0,100,100,0,0,1,4,1.5,2,80,200,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.04,Default,,0,0,0,,{\c&H003C62C8&}Somewhere{\c&H00FFFFFF&} in the back of
+Dialogue: 0,0:00:01.04,0:00:01.28,Default,,0,0,0,,Somewhere {\c&H003C62C8&}in{\c&H00FFFFFF&} the back of
+Dialogue: 0,0:00:01.28,0:00:01.44,Default,,0,0,0,,Somewhere in {\c&H003C62C8&}the{\c&H00FFFFFF&} back of
+Dialogue: 0,0:00:01.44,0:00:01.68,Default,,0,0,0,,Somewhere in the {\c&H003C62C8&}back{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:01.68,0:00:01.84,Default,,0,0,0,,Somewhere in the back {\c&H003C62C8&}of{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.84,0:00:02.00,Default,,0,0,0,,{\c&H003C62C8&}your{\c&H00FFFFFF&} mind,
+Dialogue: 0,0:00:02.00,0:00:02.64,Default,,0,0,0,,your {\c&H003C62C8&}mind,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.96,0:00:03.12,Default,,0,0,0,,{\c&H003C62C8&}you{\c&H00FFFFFF&} are still waiting.
+Dialogue: 0,0:00:03.12,0:00:03.36,Default,,0,0,0,,you {\c&H003C62C8&}are{\c&H00FFFFFF&} still waiting.
+Dialogue: 0,0:00:03.36,0:00:03.60,Default,,0,0,0,,you are {\c&H003C62C8&}still{\c&H00FFFFFF&} waiting.
+Dialogue: 0,0:00:03.60,0:00:04.32,Default,,0,0,0,,you are still {\c&H003C62C8&}waiting.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.48,0:00:04.72,Default,,0,0,0,,{\c&H003C62C8&}Waiting{\c&H00FFFFFF&} for the right Monday.
+Dialogue: 0,0:00:04.72,0:00:04.96,Default,,0,0,0,,Waiting {\c&H003C62C8&}for{\c&H00FFFFFF&} the right Monday.
+Dialogue: 0,0:00:04.96,0:00:05.04,Default,,0,0,0,,Waiting for {\c&H003C62C8&}the{\c&H00FFFFFF&} right Monday.
+Dialogue: 0,0:00:05.04,0:00:05.28,Default,,0,0,0,,Waiting for the {\c&H003C62C8&}right{\c&H00FFFFFF&} Monday.
+Dialogue: 0,0:00:05.28,0:00:06.08,Default,,0,0,0,,Waiting for the right {\c&H003C62C8&}Monday.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.32,0:00:06.64,Default,,0,0,0,,{\c&H003C62C8&}Waiting{\c&H00FFFFFF&} for a lucky break.
+Dialogue: 0,0:00:06.64,0:00:06.80,Default,,0,0,0,,Waiting {\c&H003C62C8&}for{\c&H00FFFFFF&} a lucky break.
+Dialogue: 0,0:00:06.80,0:00:06.96,Default,,0,0,0,,Waiting for {\c&H003C62C8&}a{\c&H00FFFFFF&} lucky break.
+Dialogue: 0,0:00:06.96,0:00:07.20,Default,,0,0,0,,Waiting for a {\c&H003C62C8&}lucky{\c&H00FFFFFF&} break.
+Dialogue: 0,0:00:07.20,0:00:07.68,Default,,0,0,0,,Waiting for a lucky {\c&H003C62C8&}break.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.68,0:00:07.92,Default,,0,0,0,,{\c&H003C62C8&}Waiting{\c&H00FFFFFF&} for someone to finally
+Dialogue: 0,0:00:07.92,0:00:08.08,Default,,0,0,0,,Waiting {\c&H003C62C8&}for{\c&H00FFFFFF&} someone to finally
+Dialogue: 0,0:00:08.08,0:00:08.80,Default,,0,0,0,,Waiting for {\c&H003C62C8&}someone{\c&H00FFFFFF&} to finally
+Dialogue: 0,0:00:08.80,0:00:09.12,Default,,0,0,0,,Waiting for someone {\c&H003C62C8&}to{\c&H00FFFFFF&} finally
+Dialogue: 0,0:00:09.12,0:00:09.52,Default,,0,0,0,,Waiting for someone to {\c&H003C62C8&}finally{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.52,0:00:10.08,Default,,0,0,0,,{\c&H003C62C8&}notice{\c&H00FFFFFF&} how hard you are
+Dialogue: 0,0:00:10.08,0:00:10.40,Default,,0,0,0,,notice {\c&H003C62C8&}how{\c&H00FFFFFF&} hard you are
+Dialogue: 0,0:00:10.40,0:00:10.72,Default,,0,0,0,,notice how {\c&H003C62C8&}hard{\c&H00FFFFFF&} you are
+Dialogue: 0,0:00:10.72,0:00:10.96,Default,,0,0,0,,notice how hard {\c&H003C62C8&}you{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:10.96,0:00:11.12,Default,,0,0,0,,notice how hard you {\c&H003C62C8&}are{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.12,0:00:11.84,Default,,0,0,0,,{\c&H003C62C8&}struggling.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.08,0:00:12.32,Default,,0,0,0,,{\c&H003C62C8&}Walk{\c&H00FFFFFF&} through that door and
+Dialogue: 0,0:00:12.32,0:00:12.56,Default,,0,0,0,,Walk {\c&H003C62C8&}through{\c&H00FFFFFF&} that door and
+Dialogue: 0,0:00:12.56,0:00:12.80,Default,,0,0,0,,Walk through {\c&H003C62C8&}that{\c&H00FFFFFF&} door and
+Dialogue: 0,0:00:12.80,0:00:13.44,Default,,0,0,0,,Walk through that {\c&H003C62C8&}door{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:13.44,0:00:13.76,Default,,0,0,0,,Walk through that door {\c&H003C62C8&}and{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.76,0:00:14.00,Default,,0,0,0,,{\c&H003C62C8&}pull{\c&H00FFFFFF&} you out of the
+Dialogue: 0,0:00:14.00,0:00:14.16,Default,,0,0,0,,pull {\c&H003C62C8&}you{\c&H00FFFFFF&} out of the
+Dialogue: 0,0:00:14.16,0:00:14.32,Default,,0,0,0,,pull you {\c&H003C62C8&}out{\c&H00FFFFFF&} of the
+Dialogue: 0,0:00:14.32,0:00:14.48,Default,,0,0,0,,pull you out {\c&H003C62C8&}of{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:14.48,0:00:14.56,Default,,0,0,0,,pull you out of {\c&H003C62C8&}the{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.56,0:00:14.72,Default,,0,0,0,,{\c&H003C62C8&}hole{\c&H00FFFFFF&} you are in.
+Dialogue: 0,0:00:14.72,0:00:14.96,Default,,0,0,0,,hole {\c&H003C62C8&}you{\c&H00FFFFFF&} are in.
+Dialogue: 0,0:00:14.96,0:00:15.12,Default,,0,0,0,,hole you {\c&H003C62C8&}are{\c&H00FFFFFF&} in.
+Dialogue: 0,0:00:15.12,0:00:15.28,Default,,0,0,0,,hole you are {\c&H003C62C8&}in.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.55,0:00:15.96,Default,,0,0,0,,{\c&H003C62C8&}Maybe{\c&H00FFFFFF&} you do not admit
+Dialogue: 0,0:00:15.96,0:00:16.12,Default,,0,0,0,,Maybe {\c&H003C62C8&}you{\c&H00FFFFFF&} do not admit
+Dialogue: 0,0:00:16.12,0:00:16.36,Default,,0,0,0,,Maybe you {\c&H003C62C8&}do{\c&H00FFFFFF&} not admit
+Dialogue: 0,0:00:16.36,0:00:16.44,Default,,0,0,0,,Maybe you do {\c&H003C62C8&}not{\c&H00FFFFFF&} admit
+Dialogue: 0,0:00:16.44,0:00:16.76,Default,,0,0,0,,Maybe you do not {\c&H003C62C8&}admit{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.76,0:00:16.92,Default,,0,0,0,,{\c&H003C62C8&}it{\c&H00FFFFFF&} out loud, maybe you
+Dialogue: 0,0:00:16.92,0:00:17.08,Default,,0,0,0,,it {\c&H003C62C8&}out{\c&H00FFFFFF&} loud, maybe you
+Dialogue: 0,0:00:17.08,0:00:17.56,Default,,0,0,0,,it out {\c&H003C62C8&}loud,{\c&H00FFFFFF&} maybe you
+Dialogue: 0,0:00:17.56,0:00:17.80,Default,,0,0,0,,it out loud, {\c&H003C62C8&}maybe{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:17.80,0:00:17.96,Default,,0,0,0,,it out loud, maybe {\c&H003C62C8&}you{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.96,0:00:18.20,Default,,0,0,0,,{\c&H003C62C8&}tell{\c&H00FFFFFF&} yourself you are independent,
+Dialogue: 0,0:00:18.20,0:00:18.52,Default,,0,0,0,,tell {\c&H003C62C8&}yourself{\c&H00FFFFFF&} you are independent,
+Dialogue: 0,0:00:18.52,0:00:18.76,Default,,0,0,0,,tell yourself {\c&H003C62C8&}you{\c&H00FFFFFF&} are independent,
+Dialogue: 0,0:00:18.76,0:00:19.24,Default,,0,0,0,,tell yourself you {\c&H003C62C8&}are{\c&H00FFFFFF&} independent,
+Dialogue: 0,0:00:19.24,0:00:20.28,Default,,0,0,0,,tell yourself you are {\c&H003C62C8&}independent,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.52,0:00:20.68,Default,,0,0,0,,{\c&H003C62C8&}you{\c&H00FFFFFF&} tell yourself you are
+Dialogue: 0,0:00:20.68,0:00:20.84,Default,,0,0,0,,you {\c&H003C62C8&}tell{\c&H00FFFFFF&} yourself you are
+Dialogue: 0,0:00:20.84,0:00:21.16,Default,,0,0,0,,you tell {\c&H003C62C8&}yourself{\c&H00FFFFFF&} you are
+Dialogue: 0,0:00:21.16,0:00:21.40,Default,,0,0,0,,you tell yourself {\c&H003C62C8&}you{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:21.40,0:00:21.88,Default,,0,0,0,,you tell yourself you {\c&H003C62C8&}are{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.88,0:00:22.60,Default,,0,0,0,,{\c&H003C62C8&}grinding.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.84,0:00:23.00,Default,,0,0,0,,{\c&H003C62C8&}But{\c&H00FFFFFF&} deep down, there is
+Dialogue: 0,0:00:23.00,0:00:23.24,Default,,0,0,0,,But {\c&H003C62C8&}deep{\c&H00FFFFFF&} down, there is
+Dialogue: 0,0:00:23.24,0:00:23.96,Default,,0,0,0,,But deep {\c&H003C62C8&}down,{\c&H00FFFFFF&} there is
+Dialogue: 0,0:00:23.96,0:00:24.12,Default,,0,0,0,,But deep down, {\c&H003C62C8&}there{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:24.12,0:00:24.28,Default,,0,0,0,,But deep down, there {\c&H003C62C8&}is{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.28,0:00:24.44,Default,,0,0,0,,{\c&H003C62C8&}a{\c&H00FFFFFF&} quiet voice hoping that
+Dialogue: 0,0:00:24.44,0:00:24.76,Default,,0,0,0,,a {\c&H003C62C8&}quiet{\c&H00FFFFFF&} voice hoping that
+Dialogue: 0,0:00:24.76,0:00:25.16,Default,,0,0,0,,a quiet {\c&H003C62C8&}voice{\c&H00FFFFFF&} hoping that
+Dialogue: 0,0:00:25.16,0:00:25.72,Default,,0,0,0,,a quiet voice {\c&H003C62C8&}hoping{\c&H00FFFFFF&} that
+Dialogue: 0,0:00:25.72,0:00:25.96,Default,,0,0,0,,a quiet voice hoping {\c&H003C62C8&}that{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.96,0:00:26.12,Default,,0,0,0,,{\c&H003C62C8&}a{\c&H00FFFFFF&} mentor or a partner,
+Dialogue: 0,0:00:26.12,0:00:26.60,Default,,0,0,0,,a {\c&H003C62C8&}mentor{\c&H00FFFFFF&} or a partner,
+Dialogue: 0,0:00:26.60,0:00:26.92,Default,,0,0,0,,a mentor {\c&H003C62C8&}or{\c&H00FFFFFF&} a partner,
+Dialogue: 0,0:00:26.92,0:00:27.16,Default,,0,0,0,,a mentor or {\c&H003C62C8&}a{\c&H00FFFFFF&} partner,
+Dialogue: 0,0:00:27.16,0:00:27.72,Default,,0,0,0,,a mentor or a {\c&H003C62C8&}partner,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.72,0:00:27.88,Default,,0,0,0,,{\c&H003C62C8&}a{\c&H00FFFFFF&} sudden wave of motivation
+Dialogue: 0,0:00:27.88,0:00:28.12,Default,,0,0,0,,a {\c&H003C62C8&}sudden{\c&H00FFFFFF&} wave of motivation
+Dialogue: 0,0:00:28.12,0:00:28.60,Default,,0,0,0,,a sudden {\c&H003C62C8&}wave{\c&H00FFFFFF&} of motivation
+Dialogue: 0,0:00:28.60,0:00:28.76,Default,,0,0,0,,a sudden wave {\c&H003C62C8&}of{\c&H00FFFFFF&} motivation
+Dialogue: 0,0:00:28.76,0:00:29.32,Default,,0,0,0,,a sudden wave of {\c&H003C62C8&}motivation{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.32,0:00:29.64,Default,,0,0,0,,{\c&H003C62C8&}or{\c&H00FFFFFF&} a stroke of luck
+Dialogue: 0,0:00:29.64,0:00:29.80,Default,,0,0,0,,or {\c&H003C62C8&}a{\c&H00FFFFFF&} stroke of luck
+Dialogue: 0,0:00:29.80,0:00:30.04,Default,,0,0,0,,or a {\c&H003C62C8&}stroke{\c&H00FFFFFF&} of luck
+Dialogue: 0,0:00:30.04,0:00:30.20,Default,,0,0,0,,or a stroke {\c&H003C62C8&}of{\c&H00FFFFFF&} luck
+Dialogue: 0,0:00:30.20,0:00:30.44,Default,,0,0,0,,or a stroke of {\c&H003C62C8&}luck{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.44,0:00:30.68,Default,,0,0,0,,{\c&H003C62C8&}is{\c&H00FFFFFF&} going to show up
+Dialogue: 0,0:00:30.68,0:00:30.84,Default,,0,0,0,,is {\c&H003C62C8&}going{\c&H00FFFFFF&} to show up
+Dialogue: 0,0:00:30.84,0:00:31.00,Default,,0,0,0,,is going {\c&H003C62C8&}to{\c&H00FFFFFF&} show up
+Dialogue: 0,0:00:31.00,0:00:31.24,Default,,0,0,0,,is going to {\c&H003C62C8&}show{\c&H00FFFFFF&} up
+Dialogue: 0,0:00:31.24,0:00:31.80,Default,,0,0,0,,is going to show {\c&H003C62C8&}up{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.45,0:00:31.69,Default,,0,0,0,,{\c&H003C62C8&}and{\c&H00FFFFFF&} fix the mess.
+Dialogue: 0,0:00:31.69,0:00:32.09,Default,,0,0,0,,and {\c&H003C62C8&}fix{\c&H00FFFFFF&} the mess.
+Dialogue: 0,0:00:32.09,0:00:32.25,Default,,0,0,0,,and fix {\c&H003C62C8&}the{\c&H00FFFFFF&} mess.
+Dialogue: 0,0:00:32.25,0:00:32.81,Default,,0,0,0,,and fix the {\c&H003C62C8&}mess.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.05,0:00:33.21,Default,,0,0,0,,{\c&H003C62C8&}Here{\c&H00FFFFFF&} is the brutal psychological
+Dialogue: 0,0:00:33.21,0:00:33.37,Default,,0,0,0,,Here {\c&H003C62C8&}is{\c&H00FFFFFF&} the brutal psychological
+Dialogue: 0,0:00:33.37,0:00:33.53,Default,,0,0,0,,Here is {\c&H003C62C8&}the{\c&H00FFFFFF&} brutal psychological
+Dialogue: 0,0:00:33.53,0:00:34.01,Default,,0,0,0,,Here is the {\c&H003C62C8&}brutal{\c&H00FFFFFF&} psychological
+Dialogue: 0,0:00:34.01,0:00:34.81,Default,,0,0,0,,Here is the brutal {\c&H003C62C8&}psychological{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.81,0:00:35.13,Default,,0,0,0,,{\c&H003C62C8&}truth{\c&H00FFFFFF&} that most people die
+Dialogue: 0,0:00:35.13,0:00:35.37,Default,,0,0,0,,truth {\c&H003C62C8&}that{\c&H00FFFFFF&} most people die
+Dialogue: 0,0:00:35.37,0:00:35.77,Default,,0,0,0,,truth that {\c&H003C62C8&}most{\c&H00FFFFFF&} people die
+Dialogue: 0,0:00:35.77,0:00:36.09,Default,,0,0,0,,truth that most {\c&H003C62C8&}people{\c&H00FFFFFF&} die
+Dialogue: 0,0:00:36.09,0:00:36.41,Default,,0,0,0,,truth that most people {\c&H003C62C8&}die{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.41,0:00:36.89,Default,,0,0,0,,{\c&H003C62C8&}without{\c&H00FFFFFF&} ever accepting, nobody is
+Dialogue: 0,0:00:36.89,0:00:37.13,Default,,0,0,0,,without {\c&H003C62C8&}ever{\c&H00FFFFFF&} accepting, nobody is
+Dialogue: 0,0:00:37.13,0:00:37.85,Default,,0,0,0,,without ever {\c&H003C62C8&}accepting,{\c&H00FFFFFF&} nobody is
+Dialogue: 0,0:00:37.85,0:00:38.41,Default,,0,0,0,,without ever accepting, {\c&H003C62C8&}nobody{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:38.41,0:00:38.65,Default,,0,0,0,,without ever accepting, nobody {\c&H003C62C8&}is{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.65,0:00:39.13,Default,,0,0,0,,{\c&H003C62C8&}coming.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.13,0:00:39.53,Default,,0,0,0,,{\c&H003C62C8&}Not{\c&H00FFFFFF&} your friends,
+Dialogue: 0,0:00:39.53,0:00:39.69,Default,,0,0,0,,Not {\c&H003C62C8&}your{\c&H00FFFFFF&} friends,
+Dialogue: 0,0:00:39.69,0:00:40.33,Default,,0,0,0,,Not your {\c&H003C62C8&}friends,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.57,0:00:40.73,Default,,0,0,0,,{\c&H003C62C8&}not{\c&H00FFFFFF&} your family, not your
+Dialogue: 0,0:00:40.73,0:00:40.89,Default,,0,0,0,,not {\c&H003C62C8&}your{\c&H00FFFFFF&} family, not your
+Dialogue: 0,0:00:40.89,0:00:41.69,Default,,0,0,0,,not your {\c&H003C62C8&}family,{\c&H00FFFFFF&} not your
+Dialogue: 0,0:00:41.69,0:00:41.85,Default,,0,0,0,,not your family, {\c&H003C62C8&}not{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:41.85,0:00:42.01,Default,,0,0,0,,not your family, not {\c&H003C62C8&}your{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.01,0:00:42.65,Default,,0,0,0,,{\c&H003C62C8&}boss,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:43.05,0:00:43.21,Default,,0,0,0,,{\c&H003C62C8&}not{\c&H00FFFFFF&} the universe.
+Dialogue: 0,0:00:43.21,0:00:43.37,Default,,0,0,0,,not {\c&H003C62C8&}the{\c&H00FFFFFF&} universe.
+Dialogue: 0,0:00:43.37,0:00:43.77,Default,,0,0,0,,not the {\c&H003C62C8&}universe.{\c&H00FFFFFF&}

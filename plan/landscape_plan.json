@@ -1,0 +1,1545 @@
+{
+  "title": "The Day You Realize Nobody Is Coming to Save You",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "vo_end": 612.649,
+  "end_card_dur": 3.5,
+  "total": 616.149,
+  "chapters": [
+    {
+      "id": 1,
+      "name": "The Waiting Room Illusion",
+      "start": 0.0
+    },
+    {
+      "id": 2,
+      "name": "The Savior Delusion",
+      "start": 54.81
+    },
+    {
+      "id": 3,
+      "name": "The Hidden Payoff of Helplessness",
+      "start": 160.91
+    },
+    {
+      "id": 4,
+      "name": "The Spotlight Effect & Freedom",
+      "start": 280.69
+    },
+    {
+      "id": 5,
+      "name": "Rule 1 & Rule 2: Language & Silence",
+      "start": 376.83
+    },
+    {
+      "id": 6,
+      "name": "Rule 3: Become Your Own Rescue",
+      "start": 495.65
+    },
+    {
+      "id": 7,
+      "name": "Become the Cavalry",
+      "start": 545.45
+    }
+  ],
+  "scenes": [
+    {
+      "i": 0,
+      "key": "S01",
+      "start": 0.0,
+      "end": 4.56,
+      "art": "LS-01-1",
+      "kind": "quote",
+      "title": "Still Waiting",
+      "labels": [
+        {
+          "text": "You are still waiting",
+          "t": 3.44
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 1,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 1,
+      "key": "S02",
+      "start": 4.56,
+      "end": 12.16,
+      "art": "LS-01-2",
+      "kind": "list",
+      "title": "Waiting For...",
+      "labels": [
+        {
+          "text": "The right Monday",
+          "t": 5.12
+        },
+        {
+          "text": "A lucky break",
+          "t": 7.04
+        },
+        {
+          "text": "Someone to notice",
+          "t": 9.2
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 1,
+      "fx": "fx3d_calendar_16x9",
+      "fx_extra": "anime_stagger_wait",
+      "particles": "part_dust_paper"
+    },
+    {
+      "i": 2,
+      "key": "S03",
+      "start": 12.16,
+      "end": 15.63,
+      "art": "LS-01-5",
+      "kind": "arrow",
+      "title": "The Rescue Fantasy",
+      "labels": [
+        {
+          "text": "Stuck in the hole",
+          "t": 12.16
+        },
+        {
+          "text": "Someone walks in",
+          "t": 13.84
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 1,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 3,
+      "key": "S04",
+      "start": 15.63,
+      "end": 22.91,
+      "art": "LS-01-6",
+      "kind": "vs",
+      "title": "What You Tell Yourself",
+      "labels": [
+        {
+          "text": "Independent",
+          "t": 19.315
+        },
+        {
+          "text": "Grinding",
+          "t": 21.955
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 1,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 4,
+      "key": "S05",
+      "start": 22.91,
+      "end": 33.13,
+      "art": "LS-01-7",
+      "kind": "chips",
+      "title": "The Quiet Hope",
+      "labels": [
+        {
+          "text": "A mentor",
+          "t": 26.195
+        },
+        {
+          "text": "A partner",
+          "t": 27.235
+        },
+        {
+          "text": "Motivation",
+          "t": 28.835
+        },
+        {
+          "text": "Stroke of luck",
+          "t": 30.275
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 1,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 5,
+      "key": "S06",
+      "start": 33.13,
+      "end": 44.26,
+      "art": "LS-01-8",
+      "kind": "big",
+      "title": "The Brutal Truth",
+      "labels": [
+        {
+          "text": "NOBODY IS COMING",
+          "t": 37.93
+        },
+        {
+          "text": "Not friends, family, boss, or universe",
+          "t": 39.21
+        }
+      ],
+      "dark": true,
+      "layout": "feature",
+      "chapter": 1,
+      "fx": null,
+      "fx_extra": null,
+      "particles": "part_ink_splash_dark"
+    },
+    {
+      "i": 6,
+      "key": "S07",
+      "start": 44.26,
+      "end": 54.81,
+      "art": "LS-01-9",
+      "kind": "arrow",
+      "title": "Why You Stay Trapped",
+      "labels": [
+        {
+          "text": "Brain wants the illusion",
+          "t": 47.695
+        },
+        {
+          "text": "Killing it saves you",
+          "t": 51.295
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 1,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 7,
+      "key": "S08",
+      "start": 54.81,
+      "end": 63.49,
+      "art": "LS-02-1",
+      "kind": "quote",
+      "title": "Early Programming",
+      "labels": [
+        {
+          "text": "Programmed before you had a choice",
+          "t": 58.85
+        },
+        {
+          "text": "Think back to being a kid",
+          "t": 62.85
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 2,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 8,
+      "key": "S09",
+      "start": 63.49,
+      "end": 76.22,
+      "art": "LS-02-2",
+      "kind": "list",
+      "title": "The Childhood Rescue System",
+      "labels": [
+        {
+          "text": "Got hurt -> parents stepped in",
+          "t": 69.505
+        },
+        {
+          "text": "Stuck in class -> teacher answered",
+          "t": 74.465
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 2,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 9,
+      "key": "S10",
+      "start": 76.22,
+      "end": 90.04,
+      "art": "LS-02-5",
+      "kind": "list",
+      "title": "18 Years of Survival Rules",
+      "labels": [
+        {
+          "text": "Wait for instructions",
+          "t": 84.68
+        },
+        {
+          "text": "Follow the path",
+          "t": 86.36
+        },
+        {
+          "text": "Let someone older carry it",
+          "t": 89.16
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 2,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 10,
+      "key": "S11",
+      "start": 90.04,
+      "end": 99.89,
+      "art": "LS-02-8",
+      "kind": "strike",
+      "title": "Overnight Adulthood",
+      "labels": [
+        {
+          "text": "The safety net",
+          "t": 94.04
+        },
+        {
+          "text": "The teachers",
+          "t": 96.04
+        },
+        {
+          "text": "The syllabus",
+          "t": 97.72
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 2,
+      "fx": "fx3d_trash_can_16x9",
+      "fx_extra": null,
+      "particles": "part_chalk_dust_paper"
+    },
+    {
+      "i": 11,
+      "key": "S12",
+      "start": 99.89,
+      "end": 107.5,
+      "art": "LS-03-1",
+      "kind": "big",
+      "title": "The Mind Lag",
+      "labels": [
+        {
+          "text": "SAVIOR DELUSION",
+          "t": 105.735
+        },
+        {
+          "text": "Your subconscious never got the memo",
+          "t": 100.855
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 2,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 12,
+      "key": "S13",
+      "start": 107.5,
+      "end": 126.03,
+      "art": "LS-03-3",
+      "kind": "list",
+      "title": "Scanning the Horizon",
+      "labels": [
+        {
+          "text": "Wait for the promotion",
+          "t": 116.2
+        },
+        {
+          "text": "Wait for the right person",
+          "t": 117.88
+        },
+        {
+          "text": "Wait to feel disciplined",
+          "t": 124.92
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 2,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 13,
+      "key": "S14",
+      "start": 126.03,
+      "end": 135.0,
+      "art": "LS-03-9",
+      "kind": "quote",
+      "title": "The Empty Station",
+      "labels": [
+        {
+          "text": "Holding a ticket for a train",
+          "t": 127.315
+        },
+        {
+          "text": "Never scheduled to arrive",
+          "t": 132.915
+        }
+      ],
+      "dark": true,
+      "layout": "right",
+      "chapter": 2,
+      "fx": "fx3d_pocket_watch_16x9",
+      "fx_extra": "kit_ticket_wait",
+      "particles": "part_dust_dark"
+    },
+    {
+      "i": 14,
+      "key": "S15",
+      "start": 135.0,
+      "end": 148.87,
+      "art": "LS-04-2",
+      "kind": "arrow",
+      "title": "The Real Cost",
+      "labels": [
+        {
+          "text": "Wait for rescue",
+          "t": 138.995
+        },
+        {
+          "text": "Hand away all power",
+          "t": 140.71
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 2,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 15,
+      "key": "S16",
+      "start": 148.87,
+      "end": 160.91,
+      "art": "LS-04-6",
+      "kind": "list",
+      "title": "The Waiting Room of Life",
+      "labels": [
+        {
+          "text": "Scroll another hour",
+          "t": 149.19
+        },
+        {
+          "text": "Delay the hard talk",
+          "t": 151.99
+        },
+        {
+          "text": "Stay comfortable waiting",
+          "t": 155.145
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 2,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 16,
+      "key": "S17",
+      "start": 160.91,
+      "end": 169.27,
+      "art": "LS-04-9",
+      "kind": "question",
+      "title": "The Darker Mechanism",
+      "labels": [
+        {
+          "text": "Why does your brain reward waiting?",
+          "t": 162.505
+        }
+      ],
+      "dark": true,
+      "layout": "left",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 17,
+      "key": "S18",
+      "start": 169.27,
+      "end": 178.31,
+      "art": "LS-05-1",
+      "kind": "question",
+      "title": "10, 20, 30 Years Stuck",
+      "labels": [
+        {
+          "text": "Why stay miserable with tools right in front?",
+          "t": 171.19
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 18,
+      "key": "S19",
+      "start": 178.31,
+      "end": 185.38,
+      "art": "LS-05-2",
+      "kind": "big",
+      "title": "Not Weak. Not Stupid.",
+      "labels": [
+        {
+          "text": "SECRETLY COMFORTABLE",
+          "t": 184.095
+        },
+        {
+          "text": "Being a victim feels safe",
+          "t": 183.375
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 19,
+      "key": "S20",
+      "start": 185.38,
+      "end": 198.27,
+      "art": "LS-05-4",
+      "kind": "arrow",
+      "title": "Going 100% All In",
+      "labels": [
+        {
+          "text": "Drop every excuse & try fully",
+          "t": 187.055
+        },
+        {
+          "text": "Nowhere left to hide",
+          "t": 196.83
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 20,
+      "key": "S21",
+      "start": 198.27,
+      "end": 209.96,
+      "art": "LS-05-6",
+      "kind": "quote",
+      "title": "Direct Hit to the Ego",
+      "labels": [
+        {
+          "text": "Look in the mirror",
+          "t": 200.75
+        },
+        {
+          "text": "Not good enough yet",
+          "t": 205.07
+        }
+      ],
+      "dark": true,
+      "layout": "left",
+      "chapter": 3,
+      "fx": "fx3d_mirror_16x9",
+      "fx_extra": "kit_mirror_gaze",
+      "particles": "part_shatter_dark"
+    },
+    {
+      "i": 21,
+      "key": "S22",
+      "start": 209.96,
+      "end": 218.66,
+      "art": "LS-06-1",
+      "kind": "vs",
+      "title": "Your Brain's #1 Job",
+      "labels": [
+        {
+          "text": "Make you successful",
+          "t": 211.875
+        },
+        {
+          "text": "Protect your ego",
+          "t": 214.115
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 22,
+      "key": "S23",
+      "start": 218.66,
+      "end": 229.46,
+      "art": "LS-06-3",
+      "kind": "list",
+      "title": "The Quiet Deal: Blame",
+      "labels": [
+        {
+          "text": "The economy",
+          "t": 221.94
+        },
+        {
+          "text": "Your upbringing",
+          "t": 223.22
+        },
+        {
+          "text": "Toxic people",
+          "t": 224.66
+        },
+        {
+          "text": "The algorithm & genetics",
+          "t": 227.06
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 3,
+      "fx": "matter_blame_stack_16x9",
+      "fx_extra": null,
+      "particles": "part_chalk_dust_paper"
+    },
+    {
+      "i": 23,
+      "key": "S24",
+      "start": 229.46,
+      "end": 243.54,
+      "art": "LS-06-8",
+      "kind": "arrow",
+      "title": "Untouched Potential",
+      "labels": [
+        {
+          "text": "Blame stays outside",
+          "t": 230.58
+        },
+        {
+          "text": "Feel like a sleeping giant",
+          "t": 236.745
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 24,
+      "key": "S25",
+      "start": 243.54,
+      "end": 254.25,
+      "art": "LS-07-1",
+      "kind": "big",
+      "title": "The Hidden Payoff",
+      "labels": [
+        {
+          "text": "EMOTIONAL SHIELD",
+          "t": 246.585
+        },
+        {
+          "text": "Tiny hit of relief from helplessness",
+          "t": 253.13
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 3,
+      "fx": "fx3d_balance_scale_16x9",
+      "fx_extra": "kit_shield_hide",
+      "particles": "part_chalk_dust_paper"
+    },
+    {
+      "i": 25,
+      "key": "S26",
+      "start": 254.25,
+      "end": 260.82,
+      "art": "LS-07-3",
+      "kind": "quote",
+      "title": "Off the Hook",
+      "labels": [
+        {
+          "text": "You never risk failing",
+          "t": 256.81
+        },
+        {
+          "text": "Because you never entered the arena",
+          "t": 258.97
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 26,
+      "key": "S27",
+      "start": 260.82,
+      "end": 274.9,
+      "art": "LS-07-6",
+      "kind": "list",
+      "title": "Real Problems vs Excuses",
+      "labels": [
+        {
+          "text": "Life is unfair",
+          "t": 267.705
+        },
+        {
+          "text": "Others started ahead",
+          "t": 269.865
+        },
+        {
+          "text": "Undeserved setbacks",
+          "t": 273.625
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 27,
+      "key": "S28",
+      "start": 274.9,
+      "end": 280.69,
+      "art": "LS-07-9",
+      "kind": "big",
+      "title": "Tuesday Morning",
+      "labels": [
+        {
+          "text": "STILL YOUR REALITY",
+          "t": 278.77
+        },
+        {
+          "text": "True pain doesn't erase responsibility",
+          "t": 274.905
+        }
+      ],
+      "dark": true,
+      "layout": "right",
+      "chapter": 3,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 28,
+      "key": "S29",
+      "start": 280.69,
+      "end": 295.46,
+      "art": "LS-08-1",
+      "kind": "big",
+      "title": "A Colder Reality",
+      "labels": [
+        {
+          "text": "SPOTLIGHT EFFECT",
+          "t": 294.025
+        },
+        {
+          "text": "We think everyone is watching",
+          "t": 290.37
+        }
+      ],
+      "dark": true,
+      "layout": "left",
+      "chapter": 4,
+      "fx": "fx3d_streetlamp_16x9",
+      "fx_extra": "paper_spotlight_circle",
+      "particles": "part_dust_dark"
+    },
+    {
+      "i": 29,
+      "key": "S30",
+      "start": 295.46,
+      "end": 305.3,
+      "art": "LS-08-2",
+      "kind": "chips",
+      "title": "Imaginary Audience",
+      "labels": [
+        {
+          "text": "Watching mistakes",
+          "t": 301.225
+        },
+        {
+          "text": "Judging failures",
+          "t": 302.665
+        },
+        {
+          "text": "Noticing fatigue",
+          "t": 304.185
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 4,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 30,
+      "key": "S31",
+      "start": 305.3,
+      "end": 318.61,
+      "art": "LS-08-5",
+      "kind": "list",
+      "title": "Here Is the Truth",
+      "labels": [
+        {
+          "text": "They are not watching",
+          "t": 306.58
+        },
+        {
+          "text": "Main character of their movie",
+          "t": 309.06
+        },
+        {
+          "text": "Own 2 AM regrets & bills",
+          "t": 312.26
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 4,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 31,
+      "key": "S32",
+      "start": 318.61,
+      "end": 325.88,
+      "art": "LS-08-8",
+      "kind": "quote",
+      "title": "Even People Who Love You",
+      "labels": [
+        {
+          "text": "Can carry your pain for minutes",
+          "t": 321.405
+        },
+        {
+          "text": "Then return to their own battles",
+          "t": 324.845
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 4,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 32,
+      "key": "S33",
+      "start": 325.88,
+      "end": 335.8,
+      "art": "LS-09-1",
+      "kind": "chips",
+      "title": "Sit With It",
+      "labels": [
+        {
+          "text": "It stings",
+          "t": 327.405
+        },
+        {
+          "text": "Feels cold",
+          "t": 328.685
+        },
+        {
+          "text": "Feels lonely",
+          "t": 329.965
+        },
+        {
+          "text": "Now flip it",
+          "t": 334.68
+        }
+      ],
+      "dark": true,
+      "layout": "left",
+      "chapter": 4,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 33,
+      "key": "S34",
+      "start": 335.8,
+      "end": 344.84,
+      "art": "LS-09-3",
+      "kind": "big",
+      "title": "Flip the Frame",
+      "labels": [
+        {
+          "text": "COMPLETELY FREE",
+          "t": 343.24
+        },
+        {
+          "text": "Nobody saving you & nobody watching",
+          "t": 338.12
+        }
+      ],
+      "dark": false,
+      "layout": "feature",
+      "chapter": 4,
+      "fx": null,
+      "fx_extra": null,
+      "particles": "part_gold_sparks_paper"
+    },
+    {
+      "i": 34,
+      "key": "S35",
+      "start": 344.84,
+      "end": 360.41,
+      "art": "LS-09-4",
+      "kind": "list",
+      "title": "Zero Permission Needed",
+      "labels": [
+        {
+          "text": "Reinvent yourself",
+          "t": 346.84
+        },
+        {
+          "text": "Build without applause",
+          "t": 349.435
+        },
+        {
+          "text": "Learn, fail & walk away",
+          "t": 354.715
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 4,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 35,
+      "key": "S36",
+      "start": 360.41,
+      "end": 370.17,
+      "art": "LS-09-7",
+      "kind": "arrow",
+      "title": "The Ultimate Cheat Code",
+      "labels": [
+        {
+          "text": "No one coming to rescue",
+          "t": 366.49
+        },
+        {
+          "text": "No one coming to stop you",
+          "t": 368.73
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 4,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 36,
+      "key": "S37",
+      "start": 370.17,
+      "end": 376.83,
+      "art": "LS-09-9",
+      "kind": "quote",
+      "title": "The Unlocked Cage",
+      "labels": [
+        {
+          "text": "The door was unlocked the entire time",
+          "t": 370.33
+        },
+        {
+          "text": "Waiting for someone else to open it",
+          "t": 374.035
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 4,
+      "fx": "fx3d_padlock_door_16x9",
+      "fx_extra": "paper_cage_arrow",
+      "particles": "part_gold_sparks_paper"
+    },
+    {
+      "i": 37,
+      "key": "S38",
+      "start": 376.83,
+      "end": 392.34,
+      "art": "LS-10-1",
+      "kind": "strike",
+      "title": "Tomorrow Morning",
+      "labels": [
+        {
+          "text": "Complicated routine",
+          "t": 385.395
+        },
+        {
+          "text": "10 productivity apps",
+          "t": 388.02
+        },
+        {
+          "text": "Shift how you operate",
+          "t": 390.18
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 5,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 38,
+      "key": "S39",
+      "start": 392.34,
+      "end": 402.96,
+      "art": "LS-10-2",
+      "kind": "big",
+      "title": "Three Rules",
+      "labels": [
+        {
+          "text": "RULE 1: AUDIT LANGUAGE",
+          "t": 396.82
+        },
+        {
+          "text": "Radical self-responsibility",
+          "t": 394.26
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 5,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 39,
+      "key": "S40",
+      "start": 402.96,
+      "end": 415.79,
+      "art": "LS-10-4",
+      "kind": "vs",
+      "title": "Passenger vs Driver",
+      "labels": [
+        {
+          "text": "I have to / I can't",
+          "t": 405.205
+        },
+        {
+          "text": "I choose to",
+          "t": 415.125
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 5,
+      "fx": "paper_strike_language",
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 40,
+      "key": "S41",
+      "start": 415.79,
+      "end": 433.27,
+      "art": "LS-10-6",
+      "kind": "arrow",
+      "title": "Own the Tradeoff",
+      "labels": [
+        {
+          "text": "I choose the paycheck while building exit",
+          "t": 422.75
+        },
+        {
+          "text": "I choose comfort over health today",
+          "t": 430.395
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 5,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 41,
+      "key": "S42",
+      "start": 433.27,
+      "end": 445.29,
+      "art": "LS-10-9",
+      "kind": "quote",
+      "title": "Steal the Steering Wheel",
+      "labels": [
+        {
+          "text": "Own your choices \u2014 even bad ones",
+          "t": 436.475
+        },
+        {
+          "text": "Can't fix what you refuse to own",
+          "t": 444.09
+        }
+      ],
+      "dark": true,
+      "layout": "left",
+      "chapter": 5,
+      "fx": "fx3d_key_16x9",
+      "fx_extra": "anime_steering_wheel",
+      "particles": "part_ink_splash_dark"
+    },
+    {
+      "i": 42,
+      "key": "S43",
+      "start": 445.29,
+      "end": 457.39,
+      "art": "LS-11-1",
+      "kind": "big",
+      "title": "Rule Number Two",
+      "labels": [
+        {
+          "text": "STOP ANNOUNCING STRUGGLE",
+          "t": 447.05
+        },
+        {
+          "text": "Venting creates a hidden trap",
+          "t": 449.45
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 5,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 43,
+      "key": "S44",
+      "start": 457.39,
+      "end": 470.87,
+      "art": "LS-11-2",
+      "kind": "list",
+      "title": "The Sympathy Trap",
+      "labels": [
+        {
+          "text": "Hit of sympathy",
+          "t": 458.275
+        },
+        {
+          "text": "Temporary wave of relief",
+          "t": 461.635
+        },
+        {
+          "text": "Kills drive to fix it",
+          "t": 464.275
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 5,
+      "fx": "matter_sympathy_rain_16x9",
+      "fx_extra": null,
+      "particles": "part_smoke_paper"
+    },
+    {
+      "i": 44,
+      "key": "S45",
+      "start": 470.87,
+      "end": 477.91,
+      "art": "LS-11-4",
+      "kind": "vs",
+      "title": "Feeling vs Reality",
+      "labels": [
+        {
+          "text": "Feels lighter talking",
+          "t": 472.55
+        },
+        {
+          "text": "Zero real change",
+          "t": 476.71
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 5,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 45,
+      "key": "S46",
+      "start": 477.91,
+      "end": 489.81,
+      "art": "LS-11-5",
+      "kind": "quote",
+      "title": "Go Silent. Keep Pressure.",
+      "labels": [
+        {
+          "text": "Keep your problems private",
+          "t": 479.51
+        },
+        {
+          "text": "Pressure is fuel for action",
+          "t": 486.535
+        }
+      ],
+      "dark": true,
+      "layout": "left",
+      "chapter": 5,
+      "fx": "fx3d_kettle_16x9",
+      "fx_extra": "kit_quiet_silence",
+      "particles": "part_smoke_dark"
+    },
+    {
+      "i": 46,
+      "key": "S47",
+      "start": 489.81,
+      "end": 495.65,
+      "art": "LS-11-9",
+      "kind": "arrow",
+      "title": "New Source of Comfort",
+      "labels": [
+        {
+          "text": "Stop seeking sympathy",
+          "t": 492.055
+        },
+        {
+          "text": "Find comfort in progress",
+          "t": 494.695
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 5,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 47,
+      "key": "S48",
+      "start": 495.65,
+      "end": 509.55,
+      "art": "LS-12-1",
+      "kind": "big",
+      "title": "Rule Number Three",
+      "labels": [
+        {
+          "text": "BECOME YOUR OWN RESCUE",
+          "t": 497.655
+        },
+        {
+          "text": "Imagine someone you deeply love in your life",
+          "t": 502.43
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 6,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 48,
+      "key": "S49",
+      "start": 509.55,
+      "end": 521.76,
+      "art": "LS-12-2",
+      "kind": "strike",
+      "title": "Same Life. Clear Eyes.",
+      "labels": [
+        {
+          "text": "Scroll until midnight",
+          "t": 516.725
+        },
+        {
+          "text": "Feed them excuses",
+          "t": 520.645
+        },
+        {
+          "text": "Tell them the truth",
+          "t": 514.485
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 6,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 49,
+      "key": "S50",
+      "start": 521.76,
+      "end": 531.74,
+      "art": "LS-12-5",
+      "kind": "arrow",
+      "title": "Pull Them Out",
+      "labels": [
+        {
+          "text": "Sit down & build a plan",
+          "t": 524.565
+        },
+        {
+          "text": "Treat yourself as worth saving",
+          "t": 530.06
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 6,
+      "fx": null,
+      "fx_extra": "kit_rescue_pull",
+      "particles": null
+    },
+    {
+      "i": 50,
+      "key": "S51",
+      "start": 531.74,
+      "end": 545.45,
+      "art": "LS-12-9",
+      "kind": "list",
+      "title": "Show Up Anyway",
+      "labels": [
+        {
+          "text": "Wake up on time",
+          "t": 531.74
+        },
+        {
+          "text": "Do the boring work",
+          "t": 538.38
+        },
+        {
+          "text": "Phone in another room",
+          "t": 542.085
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 6,
+      "fx": "fx3d_smartphone_16x9",
+      "fx_extra": "kit_put_phone_down",
+      "particles": "part_chalk_dust_paper"
+    },
+    {
+      "i": 51,
+      "key": "S52",
+      "start": 545.45,
+      "end": 553.58,
+      "art": "LS-13-1",
+      "kind": "vs",
+      "title": "Not Motivation",
+      "labels": [
+        {
+          "text": "Motivation disappears",
+          "t": 550.085
+        },
+        {
+          "text": "Decision stays",
+          "t": 552.485
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 7,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 52,
+      "key": "S53",
+      "start": 553.58,
+      "end": 565.02,
+      "art": "LS-13-3",
+      "kind": "big",
+      "title": "The Turning Point",
+      "labels": [
+        {
+          "text": "BECOME THE CAVALRY",
+          "t": 563.1
+        },
+        {
+          "text": "Cavalry is never going to arrive",
+          "t": 558.22
+        }
+      ],
+      "dark": true,
+      "layout": "feature",
+      "chapter": 7,
+      "fx": null,
+      "fx_extra": null,
+      "particles": "part_gold_sparks_dark"
+    },
+    {
+      "i": 53,
+      "key": "S54",
+      "start": 565.02,
+      "end": 579.35,
+      "art": "LS-13-5",
+      "kind": "quote",
+      "title": "Let It Feel Heavy",
+      "labels": [
+        {
+          "text": "Weight of your future on your shoulders",
+          "t": 573.265
+        },
+        {
+          "text": "That weight makes you strong",
+          "t": 577.825
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 7,
+      "fx": null,
+      "fx_extra": "kit_carry_weight",
+      "particles": "part_ink_drops_paper"
+    },
+    {
+      "i": 54,
+      "key": "S55",
+      "start": 579.35,
+      "end": 594.96,
+      "art": "LS-13-6",
+      "kind": "list",
+      "title": "Crossing the Bridge",
+      "labels": [
+        {
+          "text": "Stopped blaming the past",
+          "t": 589.12
+        },
+        {
+          "text": "Stopped waiting for miracles",
+          "t": 591.2
+        },
+        {
+          "text": "Accepted full ownership",
+          "t": 592.48
+        }
+      ],
+      "dark": false,
+      "layout": "left",
+      "chapter": 7,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 55,
+      "key": "S56",
+      "start": 594.96,
+      "end": 606.96,
+      "art": "LS-13-8",
+      "kind": "chips",
+      "title": "Now It Is Your Turn",
+      "labels": [
+        {
+          "text": "Close this video",
+          "t": 596.955
+        },
+        {
+          "text": "Put phone down",
+          "t": 598.555
+        },
+        {
+          "text": "Handle it today",
+          "t": 605.595
+        }
+      ],
+      "dark": false,
+      "layout": "right",
+      "chapter": 7,
+      "fx": null,
+      "fx_extra": null,
+      "particles": null
+    },
+    {
+      "i": 56,
+      "key": "S57",
+      "start": 606.96,
+      "end": 612.649,
+      "art": "LS-13-9",
+      "kind": "quote",
+      "title": "Sitting In Your Chair",
+      "labels": [
+        {
+          "text": "The person you waited for your entire life",
+          "t": 607.524
+        },
+        {
+          "text": "Is sitting in your chair right now",
+          "t": 610.324
+        }
+      ],
+      "dark": false,
+      "layout": "feature",
+      "chapter": 7,
+      "fx": "fx3d_chair_16x9",
+      "fx_extra": null,
+      "particles": "part_gold_sparks_paper"
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "LS-01": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-01.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-01.png",
+    "size_bytes": 1958432,
+    "media_name": "ec8990d7-0a4a-4cae-91ea-653530a064c0",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 46.9
+  },
+  "LS-02": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-02.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-02.png",
+    "size_bytes": 2005178,
+    "media_name": "e99abf11-486b-4689-bd13-bd4d5f467981",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 61.6
+  },
+  "LS-03": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-03.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-03.png",
+    "size_bytes": 2023473,
+    "media_name": "9b53d249-2c81-44c8-a30c-78ce5667251c",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 62.3
+  },
+  "LS-04": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-04.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-04.png",
+    "size_bytes": 1964563,
+    "media_name": "318d4b69-eb59-40ae-b858-5b09af413063",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 43.9
+  },
+  "LS-05": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-05.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-05.png",
+    "size_bytes": 2065137,
+    "media_name": "f4650bf8-9514-4d19-99b9-441df1671753",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 46.9
+  },
+  "LS-06": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-06.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-06.png",
+    "size_bytes": 2043939,
+    "media_name": "5b3b8f4d-84ff-4045-8a7e-7225d5cc1d1c",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 60.6
+  },
+  "LS-07": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-07.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-07.png",
+    "size_bytes": 1972493,
+    "media_name": "5fb2f976-f759-4001-804c-d96e6048dc6f",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 63.0
+  },
+  "LS-08": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-08.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-08.png",
+    "size_bytes": 2007615,
+    "media_name": "24157be0-0d64-4f4f-b413-0ab008f61c67",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 58.0
+  },
+  "LS-09": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-09.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-09.png",
+    "size_bytes": 1996636,
+    "media_name": "dc4ec217-7e03-47ea-b409-c4eca224a668",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 53.5
+  },
+  "LS-10": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-10.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-10.png",
+    "size_bytes": 1984012,
+    "media_name": "86266604-e88b-44ee-a866-e27e7cf0b7a8",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 47.2
+  },
+  "LS-11": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-11.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-11.png",
+    "size_bytes": 2002191,
+    "media_name": "741835fc-a585-467b-8d19-32ec0344ef43",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 51.2
+  },
+  "LS-12": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-12.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-12.png",
+    "size_bytes": 2035482,
+    "media_name": "0307663b-9b9f-474c-b680-0c17e0e0ddd7",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 50.3
+  },
+  "LS-13": {
+    "status": "ok",
+    "group": "landscape_sheets",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/LS-13.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/LS-13.png",
+    "size_bytes": 2061814,
+    "media_name": "0ce197e9-e515-4fc1-be60-6975712976ef",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 53.8
+  },
+  "KIT-CHAR-01": {
+    "status": "ok",
+    "group": "animation_kit",
+    "aspect": "1:1",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/KIT-CHAR-01.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/KIT-CHAR-01.png",
+    "size_bytes": 1943696,
+    "media_name": "94c6fd79-6be2-4e2b-9331-c57b89e84a4a",
+    "dimensions": {
+      "width": 1024,
+      "height": 1024
+    },
+    "elapsed_s": 44.3
+  },
+  "KIT-PROP-01": {
+    "status": "ok",
+    "group": "animation_kit",
+    "aspect": "1:1",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/KIT-PROP-01.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/KIT-PROP-01.png",
+    "size_bytes": 1918682,
+    "media_name": "9fa28b73-a12f-46b9-ac76-5a1e4e965ca9",
+    "dimensions": {
+      "width": 1024,
+      "height": 1024
+    },
+    "elapsed_s": 52.4
+  },
+  "S1-01": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S1-01.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S1-01.png",
+    "size_bytes": 1847580,
+    "media_name": "c42f5ef9-efd9-45a8-a3e0-e7b329dc9b4d",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 43.6
+  },
+  "S1-02": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S1-02.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S1-02.png",
+    "size_bytes": 1956272,
+    "media_name": "7aac5f89-2a19-4532-a96b-3c7b6b620733",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 48.7
+  },
+  "S1-03": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S1-03.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S1-03.png",
+    "size_bytes": 1862678,
+    "media_name": "8aa94c60-4f74-4958-8b23-e9ff5c65d003",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 39.1
+  },
+  "S2-01": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S2-01.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S2-01.png",
+    "size_bytes": 1927976,
+    "media_name": "07988a28-7bd4-4b60-95b8-7333c6964eb8",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 46.2
+  },
+  "S2-02": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S2-02.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S2-02.png",
+    "size_bytes": 2020426,
+    "media_name": "8911e4be-3411-4d46-a352-dd8aa3bffe42",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 41.7
+  },
+  "S2-03": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S2-03.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S2-03.png",
+    "size_bytes": 2029576,
+    "media_name": "ccc8caa3-0095-48fa-bd87-0cbe21d3393e",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 43.0
+  },
+  "S2-04": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S2-04.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S2-04.png",
+    "size_bytes": 2046055,
+    "media_name": "ad103ee3-4c2d-40fa-a1fd-a1460eb80f71",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 61.0
+  },
+  "S3-01": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S3-01.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S3-01.png",
+    "size_bytes": 1868335,
+    "media_name": "3082243c-4d2c-44f6-9cf7-1b9e1ac2bc5a",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 53.1
+  },
+  "S3-02": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S3-02.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S3-02.png",
+    "size_bytes": 2020779,
+    "media_name": "7cc57c92-5072-49ad-9bb1-4876f92cb1ce",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 47.8
+  },
+  "S3-03": {
+    "status": "ok",
+    "group": "short_sheets",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S3-03.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S3-03.png",
+    "size_bytes": 2275985,
+    "media_name": "67e8abfa-c486-432a-a48d-12a43a7e8fd8",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 44.9
+  },
+  "THUMB-A": {
+    "status": "ok",
+    "group": "thumbnails",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/THUMB-A.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/THUMB-A.png",
+    "size_bytes": 1787694
+  },
+  "S1-COVER-A": {
+    "status": "ok",
+    "group": "short_covers",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S1-COVER-A.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S1-COVER-A.png",
+    "size_bytes": 1425068,
+    "media_name": "4b2a8105-9f74-4176-85d4-209eef8ee3f4",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 41.3
+  },
+  "S2-COVER-A": {
+    "status": "ok",
+    "group": "short_covers",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S2-COVER-A.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S2-COVER-A.png",
+    "size_bytes": 2043092,
+    "media_name": "436256d9-368b-48ee-91dc-f63269f9381a",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 47.2
+  },
+  "S3-COVER-A": {
+    "status": "ok",
+    "group": "short_covers",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S3-COVER-A.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S3-COVER-A.png",
+    "size_bytes": 2141345,
+    "media_name": "5afb0bfd-1465-4512-9340-0cabb044a6cb",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 44.4
+  },
+  "THUMB-B": {
+    "status": "ok",
+    "group": "thumbnails",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/THUMB-B.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/THUMB-B.png",
+    "size_bytes": 2059054,
+    "media_name": "2ca008f9-9f6b-4999-a037-b2878a58bc89",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 44.9
+  },
+  "THUMB-C": {
+    "status": "ok",
+    "group": "thumbnails",
+    "aspect": "16:9",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/THUMB-C.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/THUMB-C.png",
+    "size_bytes": 1900082,
+    "media_name": "48a7c4ea-f18b-4511-95e3-ed705f06d5de",
+    "dimensions": {
+      "width": 1376,
+      "height": 768
+    },
+    "elapsed_s": 44.9
+  },
+  "S1-COVER-B": {
+    "status": "ok",
+    "group": "short_covers",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S1-COVER-B.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S1-COVER-B.png",
+    "size_bytes": 1881778,
+    "media_name": "25987835-372f-48ff-9330-ad87e7515f26",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 53.6
+  },
+  "S2-COVER-B": {
+    "status": "ok",
+    "group": "short_covers",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S2-COVER-B.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S2-COVER-B.png",
+    "size_bytes": 2062361,
+    "media_name": "a8f58ea9-9fdf-45d9-9535-56c59d8874d1",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 44.7
+  },
+  "S3-COVER-B": {
+    "status": "ok",
+    "group": "short_covers",
+    "aspect": "9:16",
+    "gflow_path": "/kaggle/working/gflow-out/nobody-is-coming/S3-COVER-B.png",
+    "input_path": "/kaggle/working/nobody-is-coming/inputs/S3-COVER-B.png",
+    "size_bytes": 1480108,
+    "media_name": "7ab5f368-067b-40fe-86a3-12f80bc8f7e7",
+    "dimensions": {
+      "width": 768,
+      "height": 1376
+    },
+    "elapsed_s": 42.8
+  }
+}
