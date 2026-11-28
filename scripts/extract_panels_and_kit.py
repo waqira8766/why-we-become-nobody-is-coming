@@ -17,11 +17,13 @@ for d in (LAYERS, NATIVE, QA_GRID, KIT_OUT):
 
 REPORT_PATH = WORK / "upscale_report.json"
 
+import os as _os
+UPSCALE = float(_os.environ.get("WWB_UPSCALE", "4"))
 def upscale_4x(img):
-    """4x Lanczos4 reconstruction with mild edge-preserving unsharp mask (honestly logged as lanczos4-unsharp-4x)."""
-    l = cv2.resize(img, (img.shape[1] * 4, img.shape[0] * 4), interpolation=cv2.INTER_LANCZOS4)
+    k = int(UPSCALE)
+    l = cv2.resize(img, (img.shape[1] * k, img.shape[0] * k), interpolation=cv2.INTER_LANCZOS4)
     sharp = cv2.addWeighted(l, 1.14, cv2.GaussianBlur(l, (0, 0), 0.9), -0.14, 0)
-    return sharp, "lanczos4-unsharp-4x"
+    return sharp, f"lanczos{int(UPSCALE)}x-unsharp"
 
 def remove_corner_sparkle(img):
     h, w = img.shape[:2]
@@ -150,7 +152,10 @@ def strip_frame_lines(a8):
     if cuts["rt"]: out[:, min(a for a, b in cuts["rt"]) - pad:] = 0
     return out
 
-def make_matte(b):
+def make_matte(b, mode="auto"):
+    """v3 matte. Light/paper panels -> 'ink' mode (delta-only alpha, NO hull fill) so paper-toned
+    panels composite as pure line-art onto the canvas with zero visible rectangle edge.
+    Dark/obsidian panels -> 'block' mode (hull fill kept, deeper edge feather + gutter trim)."""
     hh, ww = b.shape[:2]
     o = int(0.03 * min(hh, ww))
     t = max(8, int(0.05 * min(hh, ww)))
@@ -161,14 +166,28 @@ def make_matte(b):
         b[o:hh - o, ww - o - t:ww - o].reshape(-1, 3),
     ]), axis=0)
     is_dark = float(np.mean(sample)) < 95.0
+    if mode == "auto":
+        mode = "block" if is_dark else "ink"
     delta = np.max(np.abs(b.astype(np.float32) - sample), axis=2)
-    # Slightly higher threshold on dark obsidian panels so paper-grain/vignette noise drops cleanly to transparent
-    lo_thr = 16.0 if is_dark else 10.0
-    alpha = np.clip((delta - lo_thr) / 36.0, 0, 1).astype(np.float32)
+    lo_thr = 16.0 if is_dark else 7.0
+    alpha = np.clip((delta - lo_thr) / 30.0, 0, 1).astype(np.float32)
+    if mode == "ink":
+        # ink-only: catch faint pencil strokes too, then remove border strokes
+        soft = np.clip((delta - 4.0) / 22.0, 0, 1).astype(np.float32)
+        alpha = np.maximum(alpha, soft * 0.9)
+        e = max(8, int(0.018 * min(hh, ww)))
+        alpha[:e] = 0; alpha[-e:] = 0; alpha[:, :e] = 0; alpha[:, -e:] = 0
+        a8 = strip_frame_lines((alpha * 255).astype(np.uint8))
+        ns, lab, st, _ = cv2.connectedComponentsWithStats((a8 > 60).astype(np.uint8), 8)
+        for j in range(1, ns):
+            if st[j, cv2.CC_STAT_AREA] < 90:
+                a8[lab == j] = 0
+        return a8, sample.tolist(), "ink"
+
+    # block mode (dark panels)
     e = max(14, int(0.038 * min(hh, ww))) if is_dark else max(10, int(0.022 * min(hh, ww)))
     alpha[:e] = 0; alpha[-e:] = 0; alpha[:, :e] = 0; alpha[:, -e:] = 0
     if is_dark:
-        # Also trim any narrow bright gutter strip near outer 6% of dark panels
         bright_edge = (b.mean(axis=2) > 190)
         ex = int(0.07 * ww); ey = int(0.07 * hh)
         alpha[:ey, :][bright_edge[:ey, :]] = 0
@@ -188,7 +207,7 @@ def make_matte(b):
     for j in range(1, ns):
         if st[j, cv2.CC_STAT_AREA] < 140:
             a8[lab == j] = 0
-    return a8, sample.tolist()
+    return a8, sample.tolist(), "block"
 
 def content_bbox(a8):
     m = cv2.morphologyEx((a8 > 128).astype(np.uint8), cv2.MORPH_OPEN, np.ones((7, 7), np.uint8)) > 0
@@ -238,7 +257,7 @@ def main():
             crop = img[y0:y1, x0:x1]
             cv2.imwrite(str(NATIVE / f"{name}.png"), crop)
             up, method = upscale_4x(crop)
-            a8, bg_sample = make_matte(up)
+            a8, bg_sample, matte_mode = make_matte(up)
             bb = content_bbox(a8)
             rgba = np.dstack([up, a8])
             atomic_png(LAYERS / f"{name}.png", rgba)
@@ -247,7 +266,7 @@ def main():
                 "native_wh": [crop.shape[1], crop.shape[0]],
                 "upscaled_wh": [up.shape[1], up.shape[0]],
                 "bbox": bb, "bg_bgr": [round(float(x), 1) for x in bg_sample],
-                "is_dark_bg": bool(np.mean(bg_sample) < 95),
+                "is_dark_bg": bool(np.mean(bg_sample) < 95), "matte_mode": matte_mode,
             }
         REPORT_PATH.write_text(json.dumps(report, indent=2))
         print(f"[EXTRACTED] {key} ({rows*cols} panels)", flush=True)
@@ -281,7 +300,7 @@ def main():
             pad = max(12, int(min(cw, ch) * 0.04))
             crop = img[r * ch + pad:(r + 1) * ch - pad, c * cw + pad:(c + 1) * cw - pad]
             up, method = upscale_4x(crop)
-            a8, _ = make_matte(up)
+            a8, _, matte_mode = make_matte(up)
             bb = content_bbox(a8)
             x0, y0, x1, y1 = bb
             rgba = np.dstack([up, a8])[y0:y1, x0:x1]

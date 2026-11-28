@@ -19,3 +19,11 @@ Complete **Artistic Cinema v2** production package: 1 landscape episode (`1920×
 - `subtitles/` — Word-timed `.ass` and `.srt` files
 - `qa/` — Encoded QA montages and verified hard-fail QA reports
 - `seo.md` — YouTube titles, descriptions, verified chapter timestamps, tags, and Shorts SEO
+
+## v3 — Artistic Cinema (GitHub Actions rendered)
+`render-v3.yml` renders the 16:9 master + 3 native Shorts on GitHub Actions runners from
+`build-assets/render_inputs_v3.zip` (Flow artwork, extracted panels, processed narration, baked
+Seven-tool FX, fonts, CC0 assets). Music: "Ambient Piano Loop" by Peng Punker (youkon), CC0 (freesound #425985).
+Paper texture: ambientCG Paper001 (CC0). Fixes over v2: ink-only panel compositing (no rectangles),
+3D-hero scenes, gated quote bar & VS bubble, larger labels, continuous breathing motion,
+4 rotating artistic transitions, animated word-timed subtitles.

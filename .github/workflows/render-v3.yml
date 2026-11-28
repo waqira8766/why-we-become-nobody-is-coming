@@ -1,0 +1,86 @@
+name: Render v3 (Artistic Cinema)
+
+on:
+  workflow_dispatch:
+    inputs:
+      targets:
+        description: "all | 16x9 | shorts"
+        required: false
+        default: "all"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-v3
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy==1.26.4 opencv-python-headless==4.10.0.84 pillow==10.4.0 scipy==1.13.1
+
+      - name: Download render inputs (artwork, panels, audio, FX bakes, fonts)
+        run: |
+          curl -L --fail --retry 3 -o render_inputs_v3.zip \
+            "https://github.com/waqira8766/why-we-become-nobody-is-coming/releases/download/build-assets/render_inputs_v3.zip"
+          unzip -q render_inputs_v3.zip -d .
+          rm render_inputs_v3.zip
+          df -h .
+
+      - name: Verify inputs landed
+        run: |
+          test -d inputs
+          test -d work/layers
+          test -d work/fx_out_v2
+          test -f audio/voiceover_processed.wav
+          test -f assets/opensrc/audio/piano_loop_c.mp3
+          test -f assets/fonts/Montserrat-Black.ttf
+          echo "render inputs OK"
+
+      - name: Build v3 audio masters (CC0 piano bed + ducking + Tone.js SFX + EBU R128)
+        run: python scripts/build_bgm_and_mix_v3.py
+
+      - name: Render v3 (resumable chunks)
+        run: |
+          python scripts/render_artistic_v3.py ${{ github.event.inputs.targets || 'all' }} 2>&1 | tail -80
+        env:
+          WWB_UPSCALE: "2"
+
+      - name: QA v3 (technical gate + encoded montages)
+        run: python scripts/qa_v3_runner.py
+
+      - name: Upload v3 masters + QA artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: v3-masters
+          if-no-files-found: error
+          retention-days: 14
+          path: |
+            deliverables/nobody_is_coming_16x9_master_v3.mp4
+            deliverables/nobody_is_coming_short1_9x16_v3.mp4
+            deliverables/nobody_is_coming_short2_9x16_v3.mp4
+            deliverables/nobody_is_coming_short3_9x16_v3.mp4
+            deliverables/thumbnail.png
+            deliverables/short1_cover.png
+            deliverables/short2_cover.png
+            deliverables/short3_cover.png
+            qa/qa_report_v3.json
+            qa/qa_16x9_v3_montage.jpg
+            qa/qa_short1_v3_montage.jpg
+            qa/qa_short2_v3_montage.jpg
+            qa/qa_short3_v3_montage.jpg
+            work/audio_mix_v3/MUSIC_CREDIT.txt
