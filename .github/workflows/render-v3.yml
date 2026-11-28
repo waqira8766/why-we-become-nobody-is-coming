@@ -37,7 +37,7 @@ jobs:
         run: |
           curl -L --fail --retry 3 -o render_inputs_v3.zip \
             "https://github.com/waqira8766/why-we-become-nobody-is-coming/releases/download/build-assets/render_inputs_v3.zip"
-          unzip -q render_inputs_v3.zip -d .
+          unzip -o -q render_inputs_v3.zip -d .
           rm render_inputs_v3.zip
           df -h .
 
